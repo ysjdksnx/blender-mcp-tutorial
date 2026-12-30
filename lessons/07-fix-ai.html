@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="../assets/main-Cszlq-Ir.js"></script>
+  <script type="module" crossorigin src="../assets/main-GLVYheVv.js"></script>
   <link rel="stylesheet" crossorigin href="../assets/main-0htMP7Mj.css">
 </head>
 <body>
@@ -82,19 +82,24 @@
         <div class="chapter-main">
           <section class="lesson-section" id="video" data-video-placeholder>
             <h2 class="lesson-section-title">7.1 教學影片導覽</h2>
-            <div class="video-placeholder">
-              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 7 章錄製腳本">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
-              </button>
-              <div class="video-caption">影片錄製中 · V7 修正 AI 結果：對話修正與 G/R/S 微調（約 04:30）</div>
-              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            <div class="video-player-card">
+              <video class="lesson-video" controls playsinline preload="metadata" poster="../img/lessons/06c-lighting-materials.png">
+                <source src="../video/ch07-fix-ai.mp4" type="video/mp4" />
+                你的瀏覽器不支援 HTML5 影片播放，請改用現代瀏覽器開啟。
+              </video>
+              <div class="video-player-bar">
+                <span class="video-player-meta">第 7 章教學影片 · 0:35</span>
+                <button type="button" class="btn-secondary video-script-btn" data-video-script-toggle aria-expanded="false">影片重點摘要</button>
+              </div>
             </div>
             <div class="video-script-drawer" data-video-script-drawer hidden>
-              <strong>腳本重點（對應 docs/video-scripts.md 的 V7）：</strong>
+              <strong>影片重點與時間軸：</strong>
               <ul class="lesson-list" style="margin-top:8px;">
-                <li>0:00–1:15 對照 <code>07-before-mistakes.png</code> 逐一抓出浮空、穿牆、比例過大與冷白硬光</li>
-                <li>1:15–2:30 示範用對話修正整批接地與暖色補光</li>
-                <li>2:30–4:30 在 Blender 中親手點選椅子示範 <code>G + Z</code>、<code>R + Z</code>、<code>S</code> 與復原</li>
+                <li>0:00 第七章：快速修正 AI 常見瑕疵</li>
+                <li>0:07 浮空、穿牆與冷光都能快速修正</li>
+                <li>0:14 批量調整交給 AI，微調角度自己動手</li>
+                <li>0:23 G 移動、R 旋轉、S 縮放、右鍵取消</li>
+                <li>0:30 前往第 8 章：渲染輸出與匯出</li>
               </ul>
             </div>
           </section>
