@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>第 3 章：連接 MCP — Blender × AI Agent 3D 建模入門課</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="../assets/main-CpvGS9fb.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-WfR71Yyd.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="../index.html" class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
+    <div class="header-center">
+      <div class="progress-wrap">
+        <span class="progress-label">學習進度</span>
+        <div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div>
+        <span class="progress-pct" data-progress-pct>0%</span>
+      </div>
+      <div class="os-switch" role="group" aria-label="作業系統切換">
+        <button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button>
+        <button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a href="../index.html#course-map" class="nav-link">課程地圖</a>
+      <a href="./02-basics.html" class="nav-link">視角模擬器</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container">
+        <nav class="lesson-breadcrumb" aria-label="麵包屑導覽">
+          <a href="../index.html">首頁</a><span>/</span><span>第 3 章：連接 MCP</span>
+        </nav>
+        <div class="lesson-head-row">
+          <div>
+            <div class="lesson-kicker">
+              <span>CHAPTER 03 · 打通 AI 雙手</span>
+              <span class="lesson-done-pill" data-lesson-complete-badge="03" hidden>✓ 已完成</span>
+            </div>
+            <h1 class="lesson-title">連接 Blender MCP：外掛啟動、驗證與排錯</h1>
+            <p class="lesson-lead">MCP 就像是幫 Antigravity 裝上一雙能操作 Blender 的手。照著以下步驟把連線打開，再用一句話驗證成功。</p>
+            <div class="lesson-meta-bar">
+              <span class="lesson-meta-pill">預計時間：15 分鐘</span>
+              <span class="lesson-meta-pill">本機連線位址：localhost:9876</span>
+            </div>
+          </div>
+          <button type="button" class="btn-secondary" data-toggle-complete="03" aria-pressed="false">標記本章完成</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson-body container">
+      <div class="chapter-layout">
+        <aside class="chapter-toc lesson-toc-sticky" aria-label="本章目錄">
+          <div class="chapter-toc-title">本章目錄</div>
+          <ul class="chapter-toc-list">
+            <li><a href="#video" class="chapter-toc-item is-active"><span class="toc-dot"></span>3.1 連線操作影片</a></li>
+            <li><a href="#connect" class="chapter-toc-item"><span class="toc-dot"></span>3.2 啟動 Blender 端 Server</a></li>
+            <li><a href="#verify" class="chapter-toc-item"><span class="toc-dot"></span>3.3 請 AI 驗證連線</a></li>
+            <li><a href="#trouble" class="chapter-toc-item"><span class="toc-dot"></span>3.4 常見排錯清單</a></li>
+            <li><a href="#quiz" class="chapter-toc-item"><span class="toc-dot"></span>3.5 章節小測驗</a></li>
+          </ul>
+          <hr class="lesson-toc-divider" />
+          <a href="./02-basics.html" class="lesson-toc-nav-link"><span>← 上一章：生存指南</span></a>
+          <a href="./04-first-prompt.html" class="lesson-toc-nav-link"><span>下一章：第一個 Prompt</span><span>→</span></a>
+        </aside>
+
+        <div class="chapter-main">
+          <section class="lesson-section" id="video" data-video-placeholder>
+            <h2 class="lesson-section-title">3.1 連線教學影片</h2>
+            <div class="video-placeholder">
+              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 3 章錄製腳本">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
+              </button>
+              <div class="video-caption">影片錄製中 · V3 連接 Blender MCP 與排錯（約 04:00）</div>
+              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            </div>
+            <div class="video-script-drawer" data-video-script-drawer hidden>
+              <strong>腳本重點（對應 docs/video-scripts.md 的 V3）：</strong>
+              <ul class="lesson-list" style="margin-top:8px;">
+                <li>0:30–1:30 按 N 開啟 3D 視窗右側欄並切到 MCP for Blender</li>
+                <li>1:30–2:15 點擊 Connect to MCP server 啟動 localhost:9876</li>
+                <li>2:15–4:00 回 Antigravity 貼上驗證 Prompt，並示範未啟動時的錯誤訊息</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="connect">
+            <h2 class="lesson-section-title">3.2 四步驟啟動 Blender MCP 與免費素材庫</h2>
+            <div class="steps-grid">
+              <div class="step-card">
+                <span class="step-num">1</span>
+                <div>
+                  <div class="step-title">打開 Blender 並移到 3D Viewport</div>
+                  <p class="step-desc">將滑鼠游標停在中央 <strong>3D Viewport</strong> 畫布內，準備呼叫側邊欄。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">2</span>
+                <div>
+                  <div class="step-title">按 <span class="kbd">N</span> 點開 MCP for Blender</div>
+                  <p class="step-desc">按下鍵盤 <span class="kbd">N</span> 展開右側 Sidebar，點選垂直分頁標籤中的 <strong>MCP for Blender</strong>。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">3</span>
+                <div>
+                  <div class="step-title">勾選開啟 Poly Haven 免費素材庫</div>
+                  <p class="step-desc">在面板中勾選 <strong>Poly Haven</strong>（免帳號、CC0 免費家具與材質；若有開啟 Poly Pizza 也可一併勾選）。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">4</span>
+                <div>
+                  <div class="step-title">點擊 Connect to MCP server</div>
+                  <p class="step-desc">按下連線按鈕啟動本機 <code>localhost:9876</code>，並於建模期間保持 Blender 視窗開啟。</p>
+                </div>
+              </div>
+            </div>
+            <div class="callout callout-tip">
+              <div>
+                <div class="callout-title">實測重點：忘了勾選 Poly Haven 會怎樣？</div>
+                <p>預設所有素材庫都是關閉（<code>off</code>）的。如果沒勾選就請 AI 找家具，AI 會收到提示：<code>Poly Haven is switched off. Ask the user to tick it in the MCP for Blender sidebar.</code> 只要回側邊欄打勾即可立即生效！</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="verify">
+            <h2 class="lesson-section-title">3.3 在 Antigravity 用一句話驗證連線</h2>
+            <p class="lesson-prose">按下下方複製按鈕，把這句指令貼到 Antigravity 對話框裡送出。AI 會自動呼叫 <code>get_addon_status</code> 與 <code>get_scene_info</code>：</p>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">驗證連線 PROMPT</span>
+                <button type="button" class="copy-btn" data-copy-target="verify-prompt">複製指令</button>
+              </div>
+              <pre id="verify-prompt">請幫我檢查 Blender MCP 的連線狀態、目前使用的 Blender 版本、確認 Poly Haven 免費素材庫是否已開啟，並列出目前場景裡所有的物件。</pre>
+            </div>
+            <p class="lesson-prose">如果看到 AI 回覆「已連線到 Blender 5.2.1 LTS、<code>polyhaven: on</code>」並列出 <code>Cube</code>、<code>Light</code>、<code>Camera</code>，就代表連線與免費素材庫都準備完成！</p>
+          </section>
+
+          <section class="lesson-section" id="trouble">
+            <h2 class="lesson-section-title">3.4 連不上怎麼辦？快速排錯清單</h2>
+            <div class="callout callout-warn">
+              <div>
+                <div class="callout-title">最常見錯誤訊息</div>
+                <p><code>Could not connect to Blender at localhost:9876. Make sure Blender is open and the addon's server is started.</code></p>
+              </div>
+            </div>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>狀況</th>
+                    <th>可能原因</th>
+                    <th>解決方式</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>顯示 Could not connect at localhost:9876</td>
+                    <td>Blender 未開啟，或忘了按 Connect</td>
+                    <td>開啟 Blender → 3D 視窗按 <span class="kbd">N</span> → <strong>MCP for Blender</strong> → <strong>Connect to MCP server</strong></td>
+                  </tr>
+                  <tr>
+                    <td>右側欄找不到 MCP for Blender 分頁</td>
+                    <td>外掛尚未安裝或未勾選啟用</td>
+                    <td>確認已依 Antigravity MCP 指引安裝 Blender 外掛，並到 <code>Edit → Preferences → Add-ons</code> 搜尋啟用</td>
+                  </tr>
+                  <tr>
+                    <td>原本可用，突然斷線</td>
+                    <td>Blender 關閉、當機或電腦休眠</td>
+                    <td>重新開啟 Blender 並再點一次 Connect；請確認 <span class="kbd" data-os-shortcut data-mac="⌘ + S" data-win="Ctrl + S">⌘ + S</span> 養成存檔習慣</td>
+                  </tr>
+                  <tr>
+                    <td>AI 回報 Poly Haven is switched off</td>
+                    <td>側邊欄尚未勾選免費素材庫</td>
+                    <td>在 Blender 按 <span class="kbd">N</span> → <strong>MCP for Blender</strong> 分頁中將 <strong>Poly Haven</strong> 打勾</td>
+                  </tr>
+                  <tr>
+                    <td>Windows 防火牆跳出警示</td>
+                    <td>本機連接埠 9876 被詢問權限</td>
+                    <td>允許 Blender 在「私人網路」通訊（僅限本機連線）</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="quiz">
+            <h2 class="lesson-section-title">3.5 章節小測驗</h2>
+            <div data-quiz>
+              <script type="application/json">
+                {
+                  "lessonId": "03",
+                  "label": "隨堂小測驗 · 第 3 章",
+                  "questions": [
+                    {
+                      "question": "當 Antigravity 回報「Could not connect to Blender at localhost:9876」，第一步應該檢查什麼？",
+                      "options": [
+                        "確認 Blender 已開啟，且右側欄 MCP for Blender 已按下 Connect to MCP server",
+                        "把電腦硬碟格式化",
+                        "購買付費雲端渲染點數"
+                      ],
+                      "answer": 0,
+                      "explanation": "90% 以上的連線失敗都是 Blender 沒開，或側欄還沒啟動 MCP Server。"
+                    },
+                    {
+                      "question": "在 Blender 的 3D 視窗裡按下哪一個英文字母鍵可以叫出右側工具欄？",
+                      "options": ["G", "N", "X"],
+                      "answer": 1,
+                      "explanation": "N 鍵開關右側 Sidebar（工具與外掛分頁）；G 是移動、X 是刪除。"
+                    }
+                  ]
+                }
+              </script>
+            </div>
+          </section>
+
+          <div class="lesson-pager">
+            <a href="./02-basics.html" class="btn-secondary">← 上一章：生存指南</a>
+            <a href="./04-first-prompt.html" class="btn-primary">下一章：第一個 Prompt（骨架） →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

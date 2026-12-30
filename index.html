@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blender × AI Agent（MCP）3D 建模入門課</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="./assets/main-CpvGS9fb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-WfR71Yyd.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="./index.html" class="brand" aria-label="Blender × AI Agent 首頁">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
+
+    <div class="header-center">
+      <div class="progress-wrap" aria-label="整體學習進度">
+        <span class="progress-label">學習進度</span>
+        <div class="progress-track">
+          <div class="progress-fill" data-progress-fill style="width: 0%"></div>
+        </div>
+        <span class="progress-pct" data-progress-pct>0%</span>
+      </div>
+
+      <div class="os-switch" role="group" aria-label="作業系統切換">
+        <button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button>
+        <button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button>
+      </div>
+    </div>
+
+    <nav class="header-nav" aria-label="主要導覽">
+      <a href="#course-map" class="nav-link">課程地圖</a>
+      <a href="./lessons/02-basics.html" class="nav-link">視角模擬器</a>
+      <a href="./appendix/troubleshooting.html" class="nav-link">附錄</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1 class="hero-title">
+        <span class="hero-line-mask"><span class="hero-line">Blender × AI Agent</span></span>
+        <span class="hero-line-mask"><span class="hero-line line-2">3D 建模入門課</span></span>
+      </h1>
+      <p class="hero-subtitle">用對話完成第一間 3D 小房間 — 專為零基礎新手設計的 Antigravity MCP 實戰課</p>
+      <div class="hero-actions">
+        <a href="./lessons/00-preview.html" class="btn-primary">
+          <span>從第 0 章開始</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 10 20 15 15 20"></polyline>
+            <path d="M4 4v7a4 4 0 0 0 4 4h12"></path>
+          </svg>
+        </a>
+      </div>
+
+      <div class="hero-visual-wrap">
+        <div class="hero-render-frame">
+          <img
+            src="./img/final-render.png"
+            alt="Blender 5.2.1 實機 Eevee 渲染：透過 Antigravity MCP 與 Poly Haven 免費素材完成的療癒咖啡廳小房間角落"
+          />
+          <span class="concept-badge">Blender 5.2.1 實機 Eevee 渲染成品（主線全免費）</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits-section container" id="tool-intro" style="padding-bottom: 24px;">
+      <p class="section-label">先認識核心工具</p>
+      <h2 class="section-heading">什麼是 Blender 與 Antigravity？</h2>
+      <div class="benefits-grid">
+        <article>
+          <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+          </svg>
+          <h3 class="benefit-title">Blender — 免費開源的 3D 創作軟體</h3>
+          <p class="benefit-copy">全球最普及的 3D 建模、渲染與動畫工具，支援 macOS 與 Windows，永久免費且商用無限制。過去新手常因介面按鈕繁多而卻步，現在透過 AI 輔助即可輕鬆跨過門檻。</p>
+        </article>
+
+        <article>
+          <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z"></path>
+          </svg>
+          <h3 class="benefit-title">Antigravity — Google 打造的 AI Agent</h3>
+          <p class="benefit-copy">由 Google DeepMind 開發的智慧代理助手。它不只是對話視窗，更能實際理解你的創作目標、主動呼叫工具、檢查畫面並一步步完成複雜任務。</p>
+        </article>
+
+        <article>
+          <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+          </svg>
+          <h3 class="benefit-title">MCP — 幫 AI 裝上操作 Blender 的雙手</h3>
+          <p class="benefit-copy">Model Context Protocol（模型上下文協定）是連接兩者的橋樑。接通後，你只需用中文描述想要的空間與家具，Antigravity 就能直接在你的 Blender 裡即時建模與打光。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="audience-section container">
+      <h2 class="section-heading">適合這樣的你</h2>
+      <div class="audience-grid">
+        <article class="audience-card">
+          <svg class="audience-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+          </svg>
+          <h3 class="audience-title">Blender 初學者</h3>
+          <p class="audience-copy">從零開始熟悉 Blender 基本操作，不用怕介面複雜，也不需先背一堆按鈕。</p>
+        </article>
+
+        <article class="audience-card">
+          <svg class="audience-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <polyline points="9 10 7 12 9 14"></polyline>
+            <polyline points="15 10 17 12 15 14"></polyline>
+          </svg>
+          <h3 class="audience-title">AI Agent 新手</h3>
+          <p class="audience-copy">全程使用 Antigravity 內建 Blender MCP，透過白話文指令就能直接操作 3D 場景。</p>
+        </article>
+
+        <article class="audience-card">
+          <svg class="audience-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z"></path>
+          </svg>
+          <h3 class="audience-title">想做完整作品的人</h3>
+          <p class="audience-copy">主線全程免費完成「低多邊形療癒小房間」，並可匯出 .blend 與 .glb 檔案。</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="container dashed-rule-wrap">
+      <hr class="dashed-rule" id="introRule" />
+    </div>
+
+    <section class="intro-section container">
+      <p class="section-label">課程介紹</p>
+      <h2 class="section-heading">用 AI Agent 完成 3D 小房間</h2>
+      <p class="intro-subline">本課程以 macOS + Blender 5.2.1 LTS 為主線，並提供 Windows 差異切換分頁，全程不要求看懂程式碼。</p>
+      <p class="intro-meta">
+        學習時數 <strong>2–3 小時</strong><span class="dot">·</span>費用 <strong>主線全免費</strong><span class="dot">·</span>已完成 <strong data-progress-count>0 / 10</strong>
+      </p>
+    </section>
+
+    <section class="coursemap-band" id="course-map">
+      <div class="container">
+        <div class="coursemap-header">
+          <p class="section-label">課程地圖</p>
+          <h2 class="section-heading">10 個階段，從安裝到出圖</h2>
+        </div>
+
+        <div class="coursemap-grid">
+          <!-- Row 1 -->
+          <div class="stage-card" data-stage="00" data-stage-num="0" data-availability="ready">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="00" aria-label="切換第 0 章完成狀態">0</button>
+            <a href="./lessons/00-preview.html" class="stage-card-link">
+              <div class="stage-title">0 成果預覽</div>
+              <div class="stage-subline">先看到最終成品與學習路線</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">5 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>未完成</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="stage-card" data-stage="01" data-stage-num="1" data-availability="ready">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="01" aria-label="切換第 1 章完成狀態">1</button>
+            <a href="./lessons/01-install.html" class="stage-card-link">
+              <div class="stage-title">1 安裝 Blender + Antigravity</div>
+              <div class="stage-subline">macOS / Windows 環境準備</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">15 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>未完成</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="stage-card has-route" data-stage="02" data-stage-num="2" data-availability="ready">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="02" aria-label="切換第 2 章完成狀態">2</button>
+            <a href="./lessons/02-basics.html" class="stage-card-link">
+              <div class="stage-title">2 Blender 生存指南</div>
+              <div class="stage-subline">介面導覽 + 3D 視角模擬器</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">20 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>未完成</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Central Card -->
+          <div class="central-card-wrap">
+            <div class="central-card-halo" id="centralHalo"></div>
+            <div class="central-card" id="centralCard">
+              <h3 class="central-card-title">低多邊形<br />療癒小房間</h3>
+              <div class="central-card-img-wrap">
+                <img
+                  src="./img/lessons/06d-camera-closeup.png"
+                  alt="Blender MCP 實機渲染：窗邊木框扶手椅、小邊桌、檯燈與橘色咖啡杯特寫"
+                />
+                <span class="concept-badge">Blender 實機渲染</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="stage-card" data-stage="03" data-stage-num="3" data-availability="ready">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="03" aria-label="切換第 3 章完成狀態">3</button>
+            <a href="./lessons/03-connect-mcp.html" class="stage-card-link">
+              <div class="stage-title">3 連接 MCP</div>
+              <div class="stage-subline">啟用外掛、驗證連線與排錯</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">15 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>未完成</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="stage-card" data-stage="04" data-stage-num="4" data-availability="soon">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="04" aria-label="切換第 4 章完成狀態">4</button>
+            <a href="./lessons/04-first-prompt.html" class="stage-card-link">
+              <div class="stage-title">4 第一個 Prompt</div>
+              <div class="stage-subline">放方塊、改顏色</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">10 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>即將推出</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="stage-card has-route" data-stage="05" data-stage-num="5" data-availability="soon">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="05" aria-label="切換第 5 章完成狀態">5</button>
+            <a href="./lessons/05-prompt-craft.html" class="stage-card-link">
+              <div class="stage-title">5 Prompt 寫作術</div>
+              <div class="stage-subline">積木式互動練習場</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">20 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>即將推出</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="stage-card" data-stage="06" data-stage-num="6" data-availability="soon">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="06" aria-label="切換第 6 章完成狀態">6</button>
+            <a href="./lessons/06-room-build.html" class="stage-card-link">
+              <div class="stage-title">6 實戰小房間</div>
+              <div class="stage-subline">牆地窗 / 匯入家具 / 材質燈光 / 相機</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">45 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>即將推出</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="stage-card" data-stage="07" data-stage-num="7" data-availability="soon">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="07" aria-label="切換第 7 章完成狀態">7</button>
+            <a href="./lessons/07-fix-ai.html" class="stage-card-link">
+              <div class="stage-title">7 修正 AI 結果</div>
+              <div class="stage-subline">對話修正 + 手動 G/R/S 微調</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">20 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>即將推出</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="stage-card has-route" data-stage="08" data-stage-num="8" data-availability="soon">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="08" aria-label="切換第 8 章完成狀態">8</button>
+            <a href="./lessons/08-render-export.html" class="stage-card-link">
+              <div class="stage-title">8 渲染輸出</div>
+              <div class="stage-subline">Eevee 出圖、匯出 .blend/.glb</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">15 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>即將推出</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="stage-card" data-stage="09" data-stage-num="9" data-availability="soon">
+            <button type="button" class="status-disc is-pending stage-check-btn" data-stage-toggle="09" aria-label="切換第 9 章完成狀態">9</button>
+            <a href="./lessons/09-generate3d.html" class="stage-card-link">
+              <div class="stage-title">9 選修：generate_3d</div>
+              <div class="stage-subline">客製家具（會扣點數）</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">15 分鐘</span>
+                <span class="stage-status-badge" data-stage-status>即將推出</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="stage-card" data-stage="appendix" data-availability="soon">
+            <span class="status-disc is-pending" aria-hidden="true">A</span>
+            <a href="./appendix/troubleshooting.html" class="stage-card-link">
+              <div class="stage-title">附錄資源</div>
+              <div class="stage-subline">排錯、Prompt 範本庫、快捷鍵表</div>
+              <div class="stage-meta-row">
+                <span class="stage-time">隨時查閱</span>
+                <span class="stage-status-badge" data-state="soon">骨架建立</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="coursemap-toolbar">
+          <p class="coursemap-hint" style="margin-top:0;">點擊章節進入學習；點擊左側圓圈可手動切換完成狀態，或通過每章測驗自動打勾</p>
+          <button type="button" class="coursemap-reset-btn" data-reset-progress>清除學習紀錄</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="casestudy-section container">
+      <span class="quote-mark" aria-hidden="true">“</span>
+      <p class="section-label">工作流預覽</p>
+      <h2 class="section-heading">對話即建模</h2>
+
+      <div class="casestudy-grid">
+        <div class="chat-panel">
+          <div class="chat-title">Antigravity × Blender MCP 對話示意</div>
+          <div class="chat-stream">
+            <div class="chat-block">
+              <div class="chat-bubble is-assistant">我已經在 Blender 中建立了 4×4 公尺的木地板、兩面米色牆壁與一扇左側窗戶，並先擺放基本日光方便觀察比例。</div>
+              <div class="chat-meta">Agent · 步驟 6a</div>
+            </div>
+
+            <div class="chat-block is-user">
+              <div class="chat-bubble is-user">請幫我從免費素材庫找一張扶手椅和一個圓邊桌，縮放到真實大小，貼齊地板放在窗戶旁邊。</div>
+              <div class="chat-meta">你 · 步驟 6b</div>
+            </div>
+
+            <div class="chat-block">
+              <div class="chat-bubble is-assistant">已匯入免費家具並依 bounding box 校正高度，現在貼齊地板 Z = 0。你可以先轉動視角檢查，或直接請我微調角度與燈光。</div>
+              <div class="chat-meta">Agent · 步驟 6b 完成</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="casestudy-render-frame">
+          <img
+            src="./img/lessons/06d-camera-closeup.png"
+            alt="Blender MCP 實機渲染近景：貼齊地毯的扶手椅、邊桌檯燈與橘色咖啡杯"
+          />
+          <span class="concept-badge">Blender 5.2.1 實機渲染（步驟 6d）</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container dashed-rule-wrap">
+      <hr class="dashed-rule" />
+    </div>
+
+    <section class="benefits-section container">
+      <div class="benefits-header">
+        <p class="section-label">學習收益</p>
+        <h2 class="section-heading">你將學會</h2>
+      </div>
+
+      <div class="benefits-grid">
+        <article>
+          <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 12 12 17 22 12"></polyline>
+            <polyline points="2 17 12 22 22 17"></polyline>
+          </svg>
+          <h3 class="benefit-title">Blender 基礎操作</h3>
+          <p class="benefit-copy">四大介面區域、視角旋轉平移縮放、數字鍵切視角與手動 G/R/S 微調。</p>
+        </article>
+
+        <article>
+          <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            <line x1="9" y1="10" x2="9.01" y2="10"></line>
+            <line x1="12" y1="10" x2="12.01" y2="10"></line>
+            <line x1="15" y1="10" x2="15.01" y2="10"></line>
+          </svg>
+          <h3 class="benefit-title">結構化 Prompt 思維</h3>
+          <p class="benefit-copy">拆解物件、尺寸、位置、風格與材質五要素，減少浮空、比例失真與穿模。</p>
+        </article>
+
+        <article>
+          <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+          </svg>
+          <h3 class="benefit-title">可匯出的完整場景</h3>
+          <p class="benefit-copy">使用本機 Eevee 渲染成品圖，並輸出可繼續編輯與網頁展示的 .blend 與 .glb。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-section container">
+      <h2 class="closing-line">準備好開啟你的第一個 3D 場景了嗎？</h2>
+      <div class="closing-cta">
+        <a href="./lessons/00-preview.html" class="btn-primary">
+          <span>從第 0 章開始</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 10 20 15 15 20"></polyline>
+            <path d="M4 4v7a4 4 0 0 0 4 4h12"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <a href="./index.html" class="brand">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+          <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+          <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+          <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+        </svg>
+        <span class="brand-name">Blender × AI Agent</span>
+      </a>
+
+      <div class="footer-grid">
+        <div>
+          <div class="footer-col-title">入門基礎（第一階段）</div>
+          <ul class="footer-links">
+            <li><a href="./lessons/00-preview.html" class="footer-link">0 成果預覽</a></li>
+            <li><a href="./lessons/01-install.html" class="footer-link">1 安裝 Blender + Antigravity</a></li>
+            <li><a href="./lessons/02-basics.html" class="footer-link">2 Blender 生存指南</a></li>
+            <li><a href="./lessons/03-connect-mcp.html" class="footer-link">3 連接 MCP</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">實戰章節（骨架）</div>
+          <ul class="footer-links">
+            <li><a href="./lessons/04-first-prompt.html" class="footer-link">4 第一個 Prompt</a></li>
+            <li><a href="./lessons/05-prompt-craft.html" class="footer-link">5 Prompt 寫作術</a></li>
+            <li><a href="./lessons/06-room-build.html" class="footer-link">6 實戰小房間</a></li>
+            <li><a href="./lessons/07-fix-ai.html" class="footer-link">7 修正 AI 結果</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">輸出與選修</div>
+          <ul class="footer-links">
+            <li><a href="./lessons/08-render-export.html" class="footer-link">8 渲染輸出</a></li>
+            <li><a href="./lessons/09-generate3d.html" class="footer-link">9 選修：generate_3d</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">附錄資源</div>
+          <ul class="footer-links">
+            <li><a href="./appendix/troubleshooting.html" class="footer-link">排錯指引</a></li>
+            <li><a href="./appendix/prompts.html" class="footer-link">Prompt 範本庫</a></li>
+            <li><a href="./appendix/shortcuts.html" class="footer-link">快捷鍵表</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">工具生態</div>
+          <ul class="footer-links">
+            <li><a href="https://www.blender.org/" target="_blank" rel="noreferrer" class="footer-link">Blender LTS</a></li>
+            <li><a href="https://polyhaven.com/" target="_blank" rel="noreferrer" class="footer-link">Poly Haven</a></li>
+            <li><a href="https://poly.pizza/" target="_blank" rel="noreferrer" class="footer-link">Poly Pizza</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-copy">© 2026 Blender × AI Agent（MCP）3D 建模入門課 · 本站進度紀錄僅儲存於你的瀏覽器 localStorage</p>
+    </div>
+  </footer>
+
+</body>
+</html>
