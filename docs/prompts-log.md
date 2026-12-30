@@ -23,7 +23,7 @@
 
 ---
 
-## Step 6a：建立 4×4m 房間外殼（地板、兩面牆、窗洞、窗框）
+## 步驟 1：建立 4×4m 房間外殼（地板、兩面牆、窗洞、窗框）
 
 ### 定稿 Prompt
 ```text
@@ -43,7 +43,7 @@
 
 ---
 
-## Step 6b：搜尋並匯入 Poly Haven 免費家具 + 比例接地校正
+## 步驟 2：搜尋並匯入 Poly Haven 免費家具 + 比例接地校正
 
 ### 定稿 Prompt
 ```text
@@ -81,7 +81,7 @@
 
 ---
 
-## Step 6c & 6d：暖色自然窗光、材質補光與相機構圖
+## 步驟 3 & 4：暖色自然窗光、材質補光與相機構圖
 
 ### 定稿 Prompt
 ```text
@@ -94,8 +94,8 @@
 ```
 
 ### 最終產出檔案驗證
-- 步驟 6c 燈光圖（1280×720）：`public/img/lessons/06c-lighting-materials.png`
-- 步驟 6d 近景特寫（1200×1000）：`public/img/lessons/06d-camera-closeup.png`
+- 步驟 3 燈光圖（1280×720）：`public/img/lessons/06c-lighting-materials.png`
+- 步驟 4 近景特寫（1200×1000）：`public/img/lessons/06d-camera-closeup.png`
 - 第 2 章四視角教學圖：`public/img/lessons/02-four-angles.png`、`public/img/lessons/02-solid-viewport.png`
 - 畢業作品主渲染圖（1600×1000, Eevee 64 samples）：`public/img/final-render.png`
 - Blender 原始專案檔：`docs/cozy-room.blend`
