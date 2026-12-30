@@ -4,6 +4,7 @@ import { initQuizzes } from './quiz.js';
 import { initCarousels } from './carousel.js';
 import { initCompareSliders } from './compare-slider.js';
 import { initVideoPlaceholders } from './video-placeholder.js';
+import { initCourseSidebar } from './course-sidebar.js';
 
 function initTocHighlight() {
   const tocLinks = Array.from(document.querySelectorAll('.chapter-toc-item[href^="#"]'));
@@ -36,6 +37,7 @@ function initTocHighlight() {
 export function initSiteShell() {
   initOSTabs();
   initProgress();
+  initCourseSidebar();
   initQuizzes();
   initCarousels();
   initCompareSliders();
