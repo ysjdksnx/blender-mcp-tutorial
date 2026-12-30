@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>第 0 章：成果預覽 — Blender × AI Agent 3D 建模入門課</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="../index.html" class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
+    <div class="header-center">
+      <div class="progress-wrap">
+        <span class="progress-label">學習進度</span>
+        <div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div>
+        <span class="progress-pct" data-progress-pct>0%</span>
+      </div>
+      <div class="os-switch" role="group" aria-label="作業系統切換">
+        <button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button>
+        <button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a href="../index.html#course-map" class="nav-link">課程地圖</a>
+      <a href="./02-basics.html" class="nav-link">視角模擬器</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container">
+        <nav class="lesson-breadcrumb" aria-label="麵包屑導覽">
+          <a href="../index.html">首頁</a>
+          <span>/</span>
+          <span>第 0 章：成果預覽</span>
+        </nav>
+        <div class="lesson-head-row">
+          <div>
+            <div class="lesson-kicker">
+              <span>CHAPTER 00 · 入門導覽</span>
+              <span class="lesson-done-pill" data-lesson-complete-badge="00" hidden>✓ 已完成</span>
+            </div>
+            <h1 class="lesson-title">成果預覽：先看見你的畢業作品</h1>
+            <p class="lesson-lead">在安裝任何軟體之前，先花 5 分鐘了解整門課會怎麼運作、主線哪些功能完全免費，以及你最後會做出什麼樣的 3D 場景。</p>
+            <div class="lesson-meta-bar">
+              <span class="lesson-meta-pill">預計時間：5 分鐘</span>
+              <span class="lesson-meta-pill">難度：零基礎</span>
+              <span class="lesson-meta-pill">費用：完全免費</span>
+            </div>
+          </div>
+          <button type="button" class="btn-secondary" data-toggle-complete="00" aria-pressed="false">標記本章完成</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson-body container">
+      <div class="chapter-layout">
+        <aside class="chapter-toc lesson-toc-sticky" aria-label="本章目錄">
+          <div class="chapter-toc-title">本章目錄</div>
+          <ul class="chapter-toc-list">
+            <li><a href="#tools" class="chapter-toc-item is-active"><span class="toc-dot"></span>0.1 認識 Blender 與 Antigravity</a></li>
+            <li><a href="#goal" class="chapter-toc-item"><span class="toc-dot"></span>0.2 畢業作品預覽</a></li>
+            <li><a href="#video" class="chapter-toc-item"><span class="toc-dot"></span>0.3 教學影片（佔位）</a></li>
+            <li><a href="#roadmap" class="chapter-toc-item"><span class="toc-dot"></span>0.4 整體免費流程</a></li>
+            <li><a href="#compare" class="chapter-toc-item"><span class="toc-dot"></span>0.5 為什麼需要學會「修正」</a></li>
+            <li><a href="#quiz" class="chapter-toc-item"><span class="toc-dot"></span>0.6 章節小測驗</a></li>
+          </ul>
+          <hr class="lesson-toc-divider" />
+          <a href="./01-install.html" class="lesson-toc-nav-link"><span>下一章：安裝環境</span><span>→</span></a>
+        </aside>
+
+        <div class="chapter-main">
+          <section class="lesson-section" id="tools">
+            <h2 class="lesson-section-title">0.1 認識兩大主角：Blender 與 Antigravity（MCP）</h2>
+            <p class="lesson-prose">如果你是第一次接觸 3D 或 AI Agent，只要先記住這兩個角色怎麼分工就好——完全不需要懂程式語言：</p>
+            <div class="steps-grid">
+              <div class="step-card">
+                <span class="step-num">1</span>
+                <div>
+                  <div class="step-title">Blender：你的 3D 畫布與攝影棚</div>
+                  <p class="step-desc">免費、開源、跨平台（macOS / Windows）的專業 3D 軟體。它能產出真正<strong>可旋轉、可修改、可匯出 <code>.blend</code> / <code>.glb</code></strong> 的 3D 場景，而不是只能看不能動的一張平面 AI 圖片。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">2</span>
+                <div>
+                  <div class="step-title">Antigravity + Blender MCP：懂 3D 語法的貼身助教</div>
+                  <p class="step-desc">Antigravity 是由 Google DeepMind 開發的 AI Agent；透過 <strong>MCP（模型上下文協定）</strong>連線到你電腦本機的 <code>localhost:9876</code>，它就能直接替你建立牆地、匯入免費家具、設定材質與暖色燈光。</p>
+                </div>
+              </div>
+            </div>
+            <div class="callout callout-tip">
+              <div>
+                <div class="callout-title">白話比喻：你當導演，AI 當攝影組與木工</div>
+                <p>你只需要在對話框描述想要什麼風格與擺設、轉動視角檢查畫面；繁瑣的座標計算、貼圖連接與燈光參數都交給 Antigravity 透過 Blender MCP 幫你執行。</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="goal">
+            <h2 class="lesson-section-title">0.2 畢業作品：低多邊形療癒小房間／咖啡廳角落</h2>
+            <p class="lesson-prose">這門課的目標很單純：讓你做出一個<strong>「能用、可看、可繼續修改」的完整 3D 場景</strong>，而不是只有一張無法轉動的 AI 圖片。你不需要先學完 Blender 上百個建模工具，也不需要看懂 Python 程式碼。</p>
+            <div class="lesson-media-frame">
+              <img
+                src="../img/final-render.png"
+                alt="Blender 5.2.1 實機 Eevee 渲染成品：透過 Antigravity MCP 完成的療癒小房間角落"
+              />
+              <span class="concept-badge">Blender 5.2.1 實機 Eevee 渲染成品（1600×1000）</span>
+            </div>
+            <div class="callout callout-tip">
+              <div>
+                <div class="callout-title">100% 實機驗證：上圖即為透過本課程免費流程做出的真實渲染</div>
+                <p>這間房間由 <code>execute_blender_code</code> 建立牆地窗與窗簾地毯，搭配 <strong>Poly Haven CC0 免費家具</strong>（扶手椅、小邊桌、九宮格書架、盆栽、檯燈、書本）與本機 Eevee 渲染完成，全程 0 點數費用。你也可以直接下載實作匯出的 <a href="../models/room.glb" download style="color:var(--accent); text-decoration:underline;">room.glb 3D 模型檔</a>。</p>
+              </div>
+            </div>
+
+            <div class="carousel-card" data-carousel tabindex="0">
+              <div class="carousel-head">
+                <span class="carousel-title">四階段實作進程（全部來自 Blender 5.2.1 實拍）</span>
+                <span class="carousel-counter" data-carousel-counter>1 / 4</span>
+              </div>
+              <div class="carousel-stage">
+                <div class="carousel-slide" data-slide>
+                  <img class="carousel-img" src="../img/lessons/06a-room-shell.png" alt="步驟 6a：4x4m 木地板、兩面牆與窗洞外殼" />
+                  <p class="carousel-slide-caption">階段 6a：先請 AI 用程式建出 4×4m 木條地板、兩面米色牆壁與左牆真實窗洞。</p>
+                </div>
+                <div class="carousel-slide" data-slide hidden>
+                  <img class="carousel-img" src="../img/lessons/06b-furniture-placed.png" alt="步驟 6b：匯入 Poly Haven 免費家具並貼齊地面" />
+                  <p class="carousel-slide-caption">階段 6b：從 Poly Haven 免費匯入扶手椅、邊桌、書架、盆栽與書本，依 bounding box 貼齊地面與桌面。</p>
+                </div>
+                <div class="carousel-slide" data-slide hidden>
+                  <img class="carousel-img" src="../img/lessons/06c-lighting-materials.png" alt="步驟 6c：加入暖色窗戶補光與檯燈點光" />
+                  <p class="carousel-slide-caption">階段 6c：加入窗戶暖色 Area 補光、室內柔和漫射光與檯燈燈泡點光，消除死黑陰影。</p>
+                </div>
+                <div class="carousel-slide" data-slide hidden>
+                  <img class="carousel-img" src="../img/lessons/06d-camera-closeup.png" alt="步驟 6d：調整 36-40mm 相機焦距取景" />
+                  <p class="carousel-slide-caption">階段 6d：微調相機位置與焦距，即可在本機用 Eevee 秒級出圖並匯出 .glb。</p>
+                </div>
+              </div>
+              <div class="carousel-controls">
+                <button type="button" class="btn-secondary" data-carousel-prev>← 上一步</button>
+                <div class="carousel-dots" data-carousel-dots></div>
+                <button type="button" class="btn-secondary" data-carousel-next>下一步 →</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="video" data-video-placeholder>
+            <h2 class="lesson-section-title">0.3 教學影片導覽</h2>
+            <div class="video-placeholder" role="region" aria-label="第 0 章影片佔位框">
+              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 0 章錄製腳本摘要">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="7 4 20 12 7 20 7 4"></polygon>
+                </svg>
+              </button>
+              <div class="video-caption">影片錄製中 · V0 成果預覽（約 02:00）</div>
+              <div class="video-meta-row">
+                <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+              </div>
+            </div>
+            <div class="video-script-drawer" data-video-script-drawer hidden>
+              <strong>腳本重點（對應 docs/video-scripts.md 的 V0）：</strong>
+              <ul class="lesson-list" style="margin-top:8px;">
+                <li>0:00–0:20 全螢幕展示完成後的渲染成品圖</li>
+                <li>0:20–0:50 切回 Blender 旋轉 3D 場景，證明它是可編輯的真實模型</li>
+                <li>0:50–1:50 快速瀏覽教學網站課程地圖與互動模擬器</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="roadmap">
+            <h2 class="lesson-section-title">0.4 主線全程免費的四步驟工作流</h2>
+            <div class="steps-grid">
+              <div class="step-card">
+                <span class="step-num">1</span>
+                <div>
+                  <div class="step-title">建立基本空間（免費）</div>
+                  <p class="step-desc">請 AI 透過 Blender MCP 的程式工具建出 4×4m 木地板、兩面牆壁與窗洞。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">2</span>
+                <div>
+                  <div class="step-title">匯入免費家具素材</div>
+                  <p class="step-desc">從 Poly Haven / Poly Pizza 搜尋免費桌椅、咖啡杯、植物與書架並自動校正比例。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">3</span>
+                <div>
+                  <div class="step-title">對話微調 + 手動細修</div>
+                  <p class="step-desc">透過自然語言調燈光配色，遇到 5 公分浮空或穿模時用快捷鍵 G / R / S 快速修好。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">4</span>
+                <div>
+                  <div class="step-title">本機 Eevee 渲染匯出</div>
+                  <p class="step-desc">用自己電腦免費渲染高品質成圖，並匯出 <code>.blend</code> 與 <code>.glb</code> 檔案。</p>
+                </div>
+              </div>
+            </div>
+            <div class="callout callout-tip">
+              <div>
+                <div class="callout-title">提示：不用擔心誤觸付費功能</div>
+                <p>第 0–8 章主線完全不會使用會扣點數的 <code>generate_3d</code> 或付費雲端渲染 <code>render_cloud</code>。只有第 9 章選修會介紹如何評估是否需要付費客製家具。</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="compare">
+            <h2 class="lesson-section-title">0.5 為什麼 AI 生成後還要學「修正」？</h2>
+            <p class="lesson-prose">AI 幫你把 80% 的繁瑣工作做完，但 3D 場景常見「椅子浮在空中 5 公分」或「燈光太冷白」。左右拖曳下方滑桿，感受「AI 初版」與「微調後」的差別。</p>
+            <div class="compare-box" data-compare>
+              <div class="compare-head">
+                <span class="compare-title">Blender 實機對比：AI 初版常見錯誤 vs. 校正與補光後</span>
+                <span class="compare-hint">左右拖曳滑桿檢視差異</span>
+              </div>
+              <div class="compare-stage has-images">
+                <div class="compare-layer compare-before">
+                  <img class="compare-bg-img" src="../img/lessons/07-before-mistakes.png" alt="修正前：盆栽過大擋在中央、扶手椅浮空 30cm、邊桌穿牆、冷白單點光" />
+                  <span class="compare-tag left">修正前：AI 初版常見狀況</span>
+                </div>
+                <div class="compare-layer compare-after">
+                  <img class="compare-bg-img" src="../img/lessons/06c-lighting-materials.png" alt="修正後：所有家具貼齊地板桌面、書本排入書架、溫暖窗光補光" />
+                  <span class="compare-tag right">修正後：比例接地 + 暖光微調</span>
+                </div>
+                <div class="compare-divider">
+                  <div class="compare-handle" aria-hidden="true">↔</div>
+                </div>
+                <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="比較 AI 初版與修正後實拍差異" />
+              </div>
+              <div class="compare-legend">
+                <div class="compare-legend-item">
+                  <strong>修正前（AI 初版）：</strong>盆栽放大 1.85 倍擋住視線 · 扶手椅浮空 30cm · 邊桌卡牆 · 冷白硬陰影
+                </div>
+                <div class="compare-legend-item is-after">
+                  <strong>修正後（比例接地 + 補光）：</strong>依 bounding box 貼齊地面與桌面 · 書本歸位 · 窗戶暖色區域補光
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="quiz">
+            <h2 class="lesson-section-title">0.6 章節小測驗</h2>
+            <div data-quiz>
+              <script type="application/json">
+                {
+                  "lessonId": "00",
+                  "label": "隨堂小測驗 · 第 0 章",
+                  "questions": [
+                    {
+                      "question": "這門課的主線（第 0–8 章）採用哪種方式建立小房間？",
+                      "options": [
+                        "全程使用付費雲端渲染與生成式 3D 點數",
+                        "完全免費：透過 Antigravity MCP 建牆地、匯入免費素材並用本機 Eevee 渲染",
+                        "必須自己手寫超過 500 行 Python 程式"
+                      ],
+                      "answer": 1,
+                      "explanation": "主線完全免費，也不要求寫程式；付費的 generate_3d 僅放在第 9 章選修。"
+                    },
+                    {
+                      "question": "本課程使用的 AI Agent 主線工具是哪一個？",
+                      "options": [
+                        "Antigravity 內建的 Blender MCP",
+                        "只能用 Photoshop",
+                        "不需要任何 AI 工具"
+                      ],
+                      "answer": 0,
+                      "explanation": "主線統一使用 Antigravity 內建的 Blender MCP，降低新手在多種工具間切換的負擔。"
+                    }
+                  ]
+                }
+              </script>
+            </div>
+          </section>
+
+          <div class="lesson-pager">
+            <a href="../index.html#course-map" class="btn-secondary">← 回到課程地圖</a>
+            <a href="./01-install.html" class="btn-primary">下一章：安裝 Blender + Antigravity →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

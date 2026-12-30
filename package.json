@@ -1,0 +1,18 @@
+{
+  "name": "blender-mcp-tutorial",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Blender × AI Agent（MCP）3D 建模入門課 — 繁體中文互動式教學網站",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
