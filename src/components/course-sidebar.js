@@ -14,14 +14,11 @@ function getBasePrefix() {
 function getCurrentFile() {
   const path = window.location.pathname || '';
   const parts = path.split('/').filter(Boolean);
-  const last = parts[parts.length - 1] || 'index.html';
-  return last;
+  return parts[parts.length - 1] || 'index.html';
 }
 
 function isCurrentHref(targetHref) {
-  const current = getCurrentFile();
-  const targetFile = targetHref.split('/').pop();
-  return current === targetFile;
+  return getCurrentFile() === targetHref.split('/').pop();
 }
 
 function renderMapItems(base, includeMeta) {
@@ -70,7 +67,7 @@ export function initCourseSidebar() {
   const base = getBasePrefix();
   const isHome = base === './';
 
-  // 1. Add sidebar toggle button before brand
+  // 1. Place "課程地圖" toggle button on the FAR RIGHT of the header
   let toggleBtn = header.querySelector('.sidebar-toggle-btn');
   if (!toggleBtn) {
     toggleBtn = document.createElement('button');
@@ -78,7 +75,7 @@ export function initCourseSidebar() {
     toggleBtn.className = 'sidebar-toggle-btn';
     toggleBtn.setAttribute('aria-controls', 'courseDrawer');
     toggleBtn.setAttribute('aria-expanded', 'false');
-    toggleBtn.setAttribute('aria-label', '開啟課程地圖側邊欄');
+    toggleBtn.setAttribute('aria-label', '開啟右側課程地圖');
     toggleBtn.innerHTML = `
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
         <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -87,19 +84,23 @@ export function initCourseSidebar() {
       </svg>
       <span class="sidebar-toggle-label">課程地圖</span>
     `;
-    const brand = header.querySelector('.brand');
-    const leftGroup = document.createElement('div');
-    leftGroup.className = 'header-left-group';
-    if (brand) {
-      header.insertBefore(leftGroup, brand);
-      leftGroup.appendChild(toggleBtn);
-      leftGroup.appendChild(brand);
-    } else {
-      header.prepend(toggleBtn);
+
+    let rightGroup = header.querySelector('.header-right-group');
+    if (!rightGroup) {
+      rightGroup = document.createElement('div');
+      rightGroup.className = 'header-right-group';
+      const nav = header.querySelector('.header-nav');
+      if (nav) {
+        header.insertBefore(rightGroup, nav);
+        rightGroup.appendChild(nav);
+      } else {
+        header.appendChild(rightGroup);
+      }
     }
+    rightGroup.appendChild(toggleBtn);
   }
 
-  // 2. Mount slide-over drawer + backdrop
+  // 2. Mount right-side slide-over drawer + backdrop
   const backdrop = document.createElement('div');
   backdrop.className = 'course-drawer-backdrop';
   backdrop.hidden = true;
@@ -113,14 +114,16 @@ export function initCourseSidebar() {
   document.body.appendChild(backdrop);
   document.body.appendChild(drawer);
 
-  // 3. Inject persistent course map into chapter/appendix left TOC sidebar
-  const tocAside = document.querySelector('aside.chapter-toc');
-  let tocMapWrap = null;
-  if (tocAside) {
-    tocMapWrap = document.createElement('div');
-    tocMapWrap.className = 'toc-course-map';
-    tocMapWrap.setAttribute('data-toc-course-map', '');
-    tocAside.appendChild(tocMapWrap);
+  // 3. Create dedicated right-hand persistent rail on chapter/appendix pages (3-column layout)
+  const chapterLayout = document.querySelector('.chapter-layout');
+  let railAside = null;
+  if (chapterLayout) {
+    railAside = document.createElement('aside');
+    railAside.className = 'course-map-rail';
+    railAside.setAttribute('aria-label', '全課程地圖');
+    railAside.setAttribute('data-course-map-rail', '');
+    chapterLayout.appendChild(railAside);
+    chapterLayout.classList.add('has-course-rail');
   }
 
   function bindToggleChecks(scope) {
@@ -159,21 +162,21 @@ export function initCourseSidebar() {
     bindToggleChecks(drawer);
     drawer.querySelector('[data-drawer-close]')?.addEventListener('click', closeDrawer);
 
-    if (tocMapWrap) {
-      const tocItems = renderMapItems(base, false);
-      tocMapWrap.innerHTML = `
-        <hr class="lesson-toc-divider" />
+    if (railAside) {
+      const railItems = renderMapItems(base, false);
+      railAside.innerHTML = `
         <div class="toc-map-head">
           <span class="chapter-toc-title" style="margin-bottom:0;">全課程地圖</span>
           <span class="toc-map-count">${done} / ${total}</span>
         </div>
         <div class="progress-track toc-map-progress"><div class="progress-fill" style="width: ${pct}%"></div></div>
-        <ul class="toc-map-list is-compact">${tocItems.lessonsHtml}</ul>
+        <div class="toc-map-section-label is-first">主線章節（0–9）</div>
+        <ul class="toc-map-list is-compact">${railItems.lessonsHtml}</ul>
         <div class="toc-map-section-label">附錄資源</div>
-        <ul class="toc-map-list is-compact">${tocItems.appendicesHtml}</ul>
+        <ul class="toc-map-list is-compact">${railItems.appendicesHtml}</ul>
         <a href="${base}index.html" class="toc-map-home is-compact">← 返回首頁總覽</a>
       `;
-      bindToggleChecks(tocMapWrap);
+      bindToggleChecks(railAside);
     }
   }
 
@@ -207,12 +210,6 @@ export function initCourseSidebar() {
     if (isOpen) closeDrawer();
     else openDrawer();
   });
-
-  if (!isHome) {
-    header.querySelectorAll('.header-nav a[href*="index.html#course-map"]').forEach((link) => {
-      link.hidden = true;
-    });
-  }
 
   backdrop.addEventListener('click', closeDrawer);
   window.addEventListener('keydown', (e) => {
