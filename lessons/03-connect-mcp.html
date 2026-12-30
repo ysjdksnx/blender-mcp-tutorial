@@ -78,19 +78,26 @@
         <div class="chapter-main">
           <section class="lesson-section" id="video" data-video-placeholder>
             <h2 class="lesson-section-title">3.1 連線教學影片</h2>
-            <div class="video-placeholder">
-              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 3 章錄製腳本">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
-              </button>
-              <div class="video-caption">影片錄製中 · V3 連接 Blender MCP 與排錯（約 04:00）</div>
-              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            <div class="video-player-card">
+              <video class="lesson-video" controls playsinline preload="metadata" poster="../img/lessons/02-solid-viewport.png">
+                <source src="../video/ch03-connect-mcp.mp4" type="video/mp4" />
+                你的瀏覽器不支援 HTML5 影片播放，請改用現代瀏覽器開啟。
+              </video>
+              <div class="video-player-bar">
+                <span class="video-player-meta">第 3 章教學影片 · 0:46</span>
+                <button type="button" class="btn-secondary video-script-btn" data-video-script-toggle aria-expanded="false">影片重點摘要</button>
+              </div>
             </div>
             <div class="video-script-drawer" data-video-script-drawer hidden>
-              <strong>腳本重點（對應 docs/video-scripts.md 的 V3）：</strong>
+              <strong>影片重點與時間軸：</strong>
               <ul class="lesson-list" style="margin-top:8px;">
-                <li>0:30–1:30 按 N 開啟 3D 視窗右側欄並切到 MCP for Blender</li>
-                <li>1:30–2:15 點擊 Connect to MCP server 啟動 localhost:9876</li>
-                <li>2:15–4:00 回 Antigravity 貼上驗證 Prompt，並示範未啟動時的錯誤訊息</li>
+                <li>0:00 第三章：連接 Blender 與 Antigravity</li>
+                <li>0:06 按 N 鍵打開 MCP for Blender 分頁</li>
+                <li>0:12 勾選 Use Poly Haven 啟用免費素材庫</li>
+                <li>0:18 點擊 Connect，確認 localhost:9876 已連線</li>
+                <li>0:26 貼上驗證指令，能讀出版本與物件即成功</li>
+                <li>0:34 連不上時檢查視窗開啟、勾選與 9876 埠</li>
+                <li>0:41 前往第 4 章：第一個 Prompt</li>
               </ul>
             </div>
           </section>

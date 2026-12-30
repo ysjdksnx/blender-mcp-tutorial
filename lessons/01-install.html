@@ -78,19 +78,25 @@
         <div class="chapter-main">
           <section class="lesson-section" id="video" data-video-placeholder>
             <h2 class="lesson-section-title">1.1 安裝教學影片</h2>
-            <div class="video-placeholder">
-              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 1 章錄製腳本">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
-              </button>
-              <div class="video-caption">影片錄製中 · V1 安裝 Blender 與 Antigravity（約 03:00）</div>
-              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            <div class="video-player-card">
+              <video class="lesson-video" controls playsinline preload="metadata" poster="../img/lessons/02-solid-viewport.png">
+                <source src="../video/ch01-install.mp4" type="video/mp4" />
+                你的瀏覽器不支援 HTML5 影片播放，請改用現代瀏覽器開啟。
+              </video>
+              <div class="video-player-bar">
+                <span class="video-player-meta">第 1 章教學影片 · 0:34</span>
+                <button type="button" class="btn-secondary video-script-btn" data-video-script-toggle aria-expanded="false">影片重點摘要</button>
+              </div>
             </div>
             <div class="video-script-drawer" data-video-script-drawer hidden>
-              <strong>腳本重點（對應 docs/video-scripts.md 的 V1）：</strong>
+              <strong>影片重點與時間軸：</strong>
               <ul class="lesson-list" style="margin-top:8px;">
-                <li>0:30–1:20 前往 blender.org 下載 LTS 長期支援版</li>
-                <li>1:20–2:00 安裝並示範首次啟動時保持英文介面</li>
-                <li>2:00–2:45 開啟 Antigravity 並確認對話介面正常</li>
+                <li>0:00 第一章：安裝 Blender 與 Antigravity</li>
+                <li>0:06 步驟 1｜到 Blender 官網下載並完成安裝</li>
+                <li>0:12 步驟 2｜安裝 Antigravity 並啟用 Blender MCP</li>
+                <li>0:17 步驟 3｜開啟 Blender 按下 N 鍵確認右側欄</li>
+                <li>0:23 看到灰色視窗與預設方塊即代表準備完成</li>
+                <li>0:30 前往第 2 章：Blender 生存指南</li>
               </ul>
             </div>
           </section>
@@ -179,24 +185,15 @@
               </div>
               <div class="carousel-stage">
                 <div class="carousel-slide" data-slide>
-                  <div class="carousel-placeholder">
-                    <span class="carousel-placeholder-tag">待截圖</span>
-                    <p>Blender 歡迎畫面：確認 Language = English、Select With = Left</p>
-                  </div>
-                  <p class="carousel-slide-caption">步驟 1：首次開啟建議只確認語言與滑鼠左鍵選取（預設即為 Left），其餘直接點「Save New Settings」。</p>
+                  <img class="carousel-img" src="../img/lessons/01-welcome-setup.png" alt="Blender 歡迎畫面設定示意：確認 Language 為 English、Select With 為 Left" />
+                  <p class="carousel-slide-caption">步驟 1：首次開啟建議只確認語言（English）與滑鼠左鍵選取（Left），其餘直接點「Save New Settings」。</p>
                 </div>
                 <div class="carousel-slide" data-slide hidden>
-                  <div class="carousel-placeholder">
-                    <span class="carousel-placeholder-tag">待截圖</span>
-                    <p>進入 Blender 預設 3D 場景（中央一個灰色方塊 Cube）</p>
-                  </div>
+                  <img class="carousel-img" src="../img/lessons/04-default-cube.png" alt="進入 Blender 預設 3D 場景，中央是一個灰色方塊 Cube" />
                   <p class="carousel-slide-caption">步驟 2：點選「General」後會看見預設的立方體、燈光與相機，代表軟體已可正常使用。</p>
                 </div>
                 <div class="carousel-slide" data-slide hidden>
-                  <div class="carousel-placeholder">
-                    <span class="carousel-placeholder-tag">待截圖</span>
-                    <p>Antigravity 對話介面與 MCP 設定確認</p>
-                  </div>
+                  <img class="carousel-img" src="../img/lessons/01-antigravity-ready.png" alt="Antigravity 對話介面已就緒示意" />
                   <p class="carousel-slide-caption">步驟 3：回到 Antigravity，準備在第 3 章檢查 Blender MCP 外掛與啟動連線。</p>
                 </div>
               </div>

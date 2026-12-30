@@ -52,7 +52,7 @@
             <p class="lesson-lead">最後一步！用你自己的電腦免費拍出 1600×1000 高清成品圖，並把場景存成可二次編輯的 <code>.blend</code> 與能放上網互動旋轉的 <code>.glb</code> 3D 模型。</p>
             <div class="lesson-meta-bar">
               <span class="lesson-meta-pill">預計時間：15 分鐘</span>
-              <span class="lesson-meta-pill">費用：完全免費</span>
+              <span class="lesson-meta-pill">引擎：本機 Eevee</span>
               <span class="lesson-meta-pill">含線上 3D 成品預覽</span>
             </div>
           </div>
@@ -82,19 +82,24 @@
         <div class="chapter-main">
           <section class="lesson-section" id="video" data-video-placeholder>
             <h2 class="lesson-section-title">8.1 教學影片導覽</h2>
-            <div class="video-placeholder">
-              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 8 章錄製腳本">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
-              </button>
-              <div class="video-caption">影片錄製中 · V8 本機渲染與匯出 .blend / .glb（約 03:00）</div>
-              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            <div class="video-player-card">
+              <video class="lesson-video" controls playsinline preload="metadata" poster="../img/final-render.png">
+                <source src="../video/ch08-render-export.mp4" type="video/mp4" />
+                你的瀏覽器不支援 HTML5 影片播放，請改用現代瀏覽器開啟。
+              </video>
+              <div class="video-player-bar">
+                <span class="video-player-meta">第 8 章教學影片 · 0:33</span>
+                <button type="button" class="btn-secondary video-script-btn" data-video-script-toggle aria-expanded="false">影片重點摘要</button>
+              </div>
             </div>
             <div class="video-script-drawer" data-video-script-drawer hidden>
-              <strong>腳本重點（對應 docs/video-scripts.md 的 V8）：</strong>
+              <strong>影片重點與時間軸：</strong>
               <ul class="lesson-list" style="margin-top:8px;">
-                <li>0:00–0:55 比較 Workbench 灰模與本機 Eevee 渲染成品差異</li>
-                <li>0:55–1:55 貼上渲染 Prompt 輸出 1600×1000 PNG</li>
-                <li>1:55–3:00 清除未使用貼圖並匯出輕量 9.4 MB <code>room.glb</code></li>
+                <li>0:00 第八章：本機渲染與匯出模型</li>
+                <li>0:07 本機 Eevee 就能算出溫潤光影成品</li>
+                <li>0:13 .blend 保留編輯，.glb 壓縮瘦身便於分享</li>
+                <li>0:21 滑到本頁下方即可 360° 預覽 room.glb</li>
+                <li>0:28 前往第 9 章：選修 generate_3d</li>
               </ul>
             </div>
           </section>
@@ -119,7 +124,7 @@
                   <tr>
                     <td><strong>Eevee（本課主線）</strong></td>
                     <td>很快（數秒）</td>
-                    <td>即時光柵渲染，Mac 筆電也能順跑，光影溫潤且<strong>完全免費</strong>。</td>
+                    <td>本機即時渲染，Mac 筆電也能順跑，光影溫潤且不需雲端點數。</td>
                   </tr>
                   <tr>
                     <td><strong>Cycles</strong></td>

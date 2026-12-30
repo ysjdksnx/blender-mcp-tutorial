@@ -78,19 +78,25 @@
         <div class="chapter-main">
           <section class="lesson-section" id="video" data-video-placeholder>
             <h2 class="lesson-section-title">2.1 教學影片導覽</h2>
-            <div class="video-placeholder">
-              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 2 章錄製腳本">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
-              </button>
-              <div class="video-caption">影片錄製中 · V2 介面導覽與視角操作（約 05:00）</div>
-              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            <div class="video-player-card">
+              <video class="lesson-video" controls playsinline preload="metadata" poster="../img/lessons/02-solid-viewport.png">
+                <source src="../video/ch02-basics.mp4" type="video/mp4" />
+                你的瀏覽器不支援 HTML5 影片播放，請改用現代瀏覽器開啟。
+              </video>
+              <div class="video-player-bar">
+                <span class="video-player-meta">第 2 章教學影片 · 0:39</span>
+                <button type="button" class="btn-secondary video-script-btn" data-video-script-toggle aria-expanded="false">影片重點摘要</button>
+              </div>
             </div>
             <div class="video-script-drawer" data-video-script-drawer hidden>
-              <strong>腳本重點（對應 docs/video-scripts.md 的 V2）：</strong>
+              <strong>影片重點與時間軸：</strong>
               <ul class="lesson-list" style="margin-top:8px;">
-                <li>0:00–0:35 紅框介紹 3D Viewport、Outliner、Properties、Timeline 四區</li>
-                <li>0:35–2:30 中鍵旋轉、Shift+中鍵平移、滾輪縮放與筆電觸控板替代法</li>
-                <li>2:30–4:35 示範數字鍵 1 / 3 / 7 / 5 / 0 與迷路按 Home 拉回視角</li>
+                <li>0:00 第二章：熟悉介面與視角操作</li>
+                <li>0:05 先記住 3D 視角、大綱清單與屬性面板三區</li>
+                <li>0:13 中鍵旋轉、Shift＋中鍵平移、滾輪縮放</li>
+                <li>0:20 數字鍵 1 正視、3 側視、7 頂視、0 相機</li>
+                <li>0:28 多切角度檢查，能最快抓出浮空或穿牆</li>
+                <li>0:33 練習本頁 3D 視角模擬器後前往第 3 章</li>
               </ul>
             </div>
           </section>
