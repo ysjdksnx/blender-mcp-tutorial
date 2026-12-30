@@ -3,31 +3,156 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>附錄：排錯指引 — Blender × AI Agent 3D 建模入門課</title>
+  <title>附錄 A：排錯指引 — Blender × AI Agent 3D 建模入門課</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
 </head>
 <body>
   <header class="site-header">
-    <a href="../index.html" class="brand"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" /><polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" /><polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" /><text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text></svg><span class="brand-name">Blender × AI Agent</span></a>
+    <a href="../index.html" class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
     <div class="header-center">
       <div class="progress-wrap"><span class="progress-label">學習進度</span><div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div><span class="progress-pct" data-progress-pct>0%</span></div>
       <div class="os-switch" role="group" aria-label="作業系統切換"><button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button><button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button></div>
     </div>
-    <nav class="header-nav"><a href="../index.html#course-map" class="nav-link">課程地圖</a><a href="./prompts.html" class="nav-link">Prompt 範本庫</a><a href="./shortcuts.html" class="nav-link">快捷鍵表</a></nav>
+    <nav class="header-nav">
+      <a href="../index.html#course-map" class="nav-link">課程地圖</a>
+      <a href="./prompts.html" class="nav-link">Prompt 範本庫</a>
+      <a href="./shortcuts.html" class="nav-link">快捷鍵表</a>
+    </nav>
   </header>
-  <main class="container" style="padding:64px 20px 112px;">
-    <div class="soon-card">
-      <span class="soon-badge">附錄骨架 · 第二階段擴充</span>
-      <h1 class="soon-title">附錄 A：常見排錯與其他 MCP 客戶端</h1>
-      <p class="soon-desc">完整版將收錄互動式 MCP 排錯檢查樹，以及 Claude Desktop / Cursor 連接 Blender MCP 的簡要對照補充。</p>
-      <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
-        <a href="../lessons/03-connect-mcp.html" class="btn-secondary">先看第 3 章基本排錯</a>
-        <a href="../index.html#course-map" class="btn-primary">返回課程地圖</a>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container">
+        <nav class="lesson-breadcrumb" aria-label="麵包屑導覽">
+          <a href="../index.html">首頁</a><span>/</span><span>附錄 A：排錯指引</span>
+        </nav>
+        <div class="lesson-head-row">
+          <div>
+            <div class="lesson-kicker"><span>APPENDIX A · 隨時查閱</span></div>
+            <h1 class="lesson-title">常見排錯指引與其他 MCP 客戶端簡介</h1>
+            <p class="lesson-lead">連線失敗、素材庫沒開、家具飄在空中、渲染全黑或模型檔案太大？直接從下面對照表找解法即可。</p>
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <section class="lesson-body container">
+      <div class="chapter-layout">
+        <aside class="chapter-toc lesson-toc-sticky" aria-label="附錄目錄">
+          <div class="chapter-toc-title">附錄 A 目錄</div>
+          <ul class="chapter-toc-list">
+            <li><a href="#table" class="chapter-toc-item is-active"><span class="toc-dot"></span>A.1 完整排錯對照表</a></li>
+            <li><a href="#clients" class="chapter-toc-item"><span class="toc-dot"></span>A.2 其他 MCP 客戶端簡介</a></li>
+          </ul>
+          <hr class="lesson-toc-divider" />
+          <a href="./prompts.html" class="lesson-toc-nav-link"><span>附錄 B：Prompt 範本庫</span><span>→</span></a>
+          <a href="./shortcuts.html" class="lesson-toc-nav-link"><span>附錄 C：快捷鍵表</span><span>→</span></a>
+        </aside>
+
+        <div class="chapter-main">
+          <section class="lesson-section" id="table">
+            <h2 class="lesson-section-title">A.1 完整排錯對照表</h2>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>狀況 / 錯誤訊息</th>
+                    <th>最常見原因</th>
+                    <th>快速解決方法</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code>Could not connect at localhost:9876</code></td>
+                    <td>Blender 未開啟，或沒啟動 Server</td>
+                    <td>打開 Blender → 3D 視窗按 <span class="kbd">N</span> → <strong>MCP for Blender</strong> → <strong>Connect to MCP server</strong></td>
+                  </tr>
+                  <tr>
+                    <td>右側欄找不到 <code>MCP for Blender</code></td>
+                    <td>外掛尚未安裝或未勾選啟用</td>
+                    <td>前往 <code>Edit → Preferences → Add-ons</code> 搜尋啟用外掛，確認無版本警告</td>
+                  </tr>
+                  <tr>
+                    <td><code>Poly Haven is switched off</code></td>
+                    <td>側欄的免費素材庫尚未勾選</td>
+                    <td>在 <strong>MCP for Blender</strong> 面板中勾選 <strong>Poly Haven</strong>（免帳號即用）</td>
+                  </tr>
+                  <tr>
+                    <td>AI 說改好橘色但畫面還是灰色</td>
+                    <td>檢視模式停留在 Solid 灰模</td>
+                    <td>點選 Blender 3D 視窗右上角最右邊的 <strong>Material Preview / Rendered</strong> 球體圖示</td>
+                  </tr>
+                  <tr>
+                    <td>匯入家具浮空、巨大或穿牆</td>
+                    <td>模型原始比例與原點位置不一</td>
+                    <td>使用第 7 章範本 A/B，請 AI 依 <code>world_bounding_box</code> 縮放並貼齊 <code>Z = 0</code></td>
+                  </tr>
+                  <tr>
+                    <td>Eevee 渲染出來整張全黑</td>
+                    <td>無燈光、相機朝向牆外，或背景板擋光</td>
+                    <td>按 <span class="kbd">0</span> 確認相機畫面；檢查窗外 <code>Window_Sky_Backdrop</code> 的 <code>visible_shadow</code> 是否已關閉</td>
+                  </tr>
+                  <tr>
+                    <td>匯出 <code>.glb</code> 超過 50 MB</td>
+                    <td>未清除未使用貼圖或使用無壓縮 PNG</td>
+                    <td>先執行 <code>orphans_purge</code> 清除孤兒資料，再用 JPEG（品質 85）重新匯出</td>
+                  </tr>
+                  <tr>
+                    <td>Windows 防火牆跳出警示</td>
+                    <td>系統詢問本機埠 9876 通訊權限</td>
+                    <td>勾選允許 Blender 於「私人網路」通訊即可（僅限本機連線，不會對外開放）</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="clients">
+            <h2 class="lesson-section-title">A.2 其他 MCP 客戶端簡介（延伸參考）</h2>
+            <p class="lesson-prose">本課程主線全程統一使用 <strong>Antigravity 內建 Blender MCP</strong>，方便零基礎新手少裝工具、直接上手。若你未來想了解其他生態系，以下簡短補充：</p>
+            <div class="steps-grid">
+              <div class="step-card">
+                <span class="step-num">1</span>
+                <div>
+                  <div class="step-title">Claude Desktop</div>
+                  <p class="step-desc">需自行編輯本機 JSON 設定檔並搭配 Python <code>uv</code> 環境啟動 <code>blender-mcp</code> 社群外掛，設定步驟較多，適合進階玩家參考。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">2</span>
+                <div>
+                  <div class="step-title">Cursor / VS Code 類 IDE</div>
+                  <p class="step-desc">介面偏軟體工程師使用，同樣需於 MCP 設定檔加入 Blender Server 命令。若你不會寫程式，建議繼續留在 Antigravity 主線即可。</p>
+                </div>
+              </div>
+            </div>
+            <div class="callout callout-tip">
+              <div>
+                <div class="callout-title">提醒：主線不需要切換到其他工具</div>
+                <p>第 0–9 章的所有 Prompt 寫法、接地校正觀念與 Blender 操作，在任何支援 MCP 的 AI 客戶端都完全通用。</p>
+              </div>
+            </div>
+          </section>
+
+          <div class="lesson-pager">
+            <a href="../lessons/09-generate3d.html" class="btn-secondary">← 回到第 9 章</a>
+            <a href="./prompts.html" class="btn-primary">前往附錄 B：Prompt 範本庫 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>

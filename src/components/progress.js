@@ -5,12 +5,12 @@ export const LESSONS = [
   { id: '01', num: '1', title: '安裝 Blender + Antigravity', sub: '環境準備', time: '15 分鐘', href: 'lessons/01-install.html', status: 'ready' },
   { id: '02', num: '2', title: 'Blender 生存指南', sub: '介面導覽 + 3D 視角模擬器', time: '20 分鐘', href: 'lessons/02-basics.html', status: 'ready' },
   { id: '03', num: '3', title: '連接 MCP', sub: '安裝外掛、驗證、排錯', time: '15 分鐘', href: 'lessons/03-connect-mcp.html', status: 'ready' },
-  { id: '04', num: '4', title: '第一個 Prompt', sub: '放方塊、改顏色', time: '10 分鐘', href: 'lessons/04-first-prompt.html', status: 'soon' },
-  { id: '05', num: '5', title: 'Prompt 寫作術', sub: '互動練習場', time: '20 分鐘', href: 'lessons/05-prompt-craft.html', status: 'soon' },
-  { id: '06', num: '6', title: '實戰小房間', sub: '牆地窗 / 匯入家具 / 材質燈光 / 相機', time: '45 分鐘', href: 'lessons/06-room-build.html', status: 'soon' },
-  { id: '07', num: '7', title: '修正 AI 結果', sub: '對話修正 + 手動 G/R/S 微調', time: '20 分鐘', href: 'lessons/07-fix-ai.html', status: 'soon' },
-  { id: '08', num: '8', title: '渲染輸出', sub: 'Eevee 出圖、匯出 .blend/.glb', time: '15 分鐘', href: 'lessons/08-render-export.html', status: 'soon' },
-  { id: '09', num: '9', title: '選修：generate_3d', sub: '客製家具（會扣點數）', time: '15 分鐘', href: 'lessons/09-generate3d.html', status: 'soon' },
+  { id: '04', num: '4', title: '第一個 Prompt', sub: '放方塊、改顏色', time: '10 分鐘', href: 'lessons/04-first-prompt.html', status: 'ready' },
+  { id: '05', num: '5', title: 'Prompt 寫作術', sub: '互動練習場', time: '20 分鐘', href: 'lessons/05-prompt-craft.html', status: 'ready' },
+  { id: '06', num: '6', title: '實戰小房間', sub: '牆地窗 / 匯入家具 / 材質燈光 / 相機', time: '45 分鐘', href: 'lessons/06-room-build.html', status: 'ready' },
+  { id: '07', num: '7', title: '修正 AI 結果', sub: '對話修正 + 手動 G/R/S 微調', time: '20 分鐘', href: 'lessons/07-fix-ai.html', status: 'ready' },
+  { id: '08', num: '8', title: '渲染輸出', sub: 'Eevee 出圖、匯出 .blend/.glb', time: '15 分鐘', href: 'lessons/08-render-export.html', status: 'ready' },
+  { id: '09', num: '9', title: '選修：generate_3d', sub: '客製家具（會扣點數）', time: '15 分鐘', href: 'lessons/09-generate3d.html', status: 'ready' },
 ];
 
 export const MAIN_LESSON_IDS = LESSONS.map((l) => l.id);

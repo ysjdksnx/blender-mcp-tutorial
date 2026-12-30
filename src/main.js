@@ -2,6 +2,8 @@ import './styles/base.css';
 import './styles/lessons.css';
 import { initSiteShell } from './components/shell.js';
 import { initViewportSim } from './sim/viewport-sim.js';
+import { initPromptBuilder } from './components/prompt-builder.js';
+import { initGlbViewer } from './components/glb-viewer.js';
 
 function initCopyButtons() {
   document.querySelectorAll('[data-copy-target]').forEach((btn) => {
@@ -21,6 +23,35 @@ function initCopyButtons() {
         btn.textContent = orig;
       }, 1600);
     });
+  });
+}
+
+function initFixPickers() {
+  document.querySelectorAll('[data-fix-picker]').forEach((root) => {
+    const buttons = Array.from(root.querySelectorAll('[data-fix-case]'));
+    const panels = Array.from(root.querySelectorAll('[data-fix-result]'));
+    if (!buttons.length || !panels.length) return;
+
+    function selectCase(id) {
+      buttons.forEach((btn) => {
+        const active = btn.getAttribute('data-fix-case') === id;
+        btn.classList.toggle('is-selected', active);
+        btn.setAttribute('aria-pressed', String(active));
+      });
+      panels.forEach((panel) => {
+        panel.hidden = panel.getAttribute('data-fix-result') !== id;
+      });
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-fix-case');
+        if (id) selectCase(id);
+      });
+    });
+
+    const firstId = buttons[0].getAttribute('data-fix-case');
+    if (firstId) selectCase(firstId);
   });
 }
 
@@ -80,9 +111,18 @@ function initScrollReveals() {
 
 initSiteShell();
 initCopyButtons();
+initFixPickers();
 initScrollReveals();
 
 const simRoot = document.querySelector('[data-viewport-sim]');
 if (simRoot) {
   initViewportSim(simRoot);
 }
+
+document.querySelectorAll('[data-prompt-builder]').forEach((el) => {
+  initPromptBuilder(el);
+});
+
+document.querySelectorAll('[data-glb-viewer]').forEach((el) => {
+  initGlbViewer(el);
+});

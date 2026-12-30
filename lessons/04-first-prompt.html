@@ -10,24 +10,241 @@
 </head>
 <body>
   <header class="site-header">
-    <a href="../index.html" class="brand"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" /><polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" /><polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" /><text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text></svg><span class="brand-name">Blender × AI Agent</span></a>
+    <a href="../index.html" class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
     <div class="header-center">
-      <div class="progress-wrap"><span class="progress-label">學習進度</span><div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div><span class="progress-pct" data-progress-pct>0%</span></div>
-      <div class="os-switch" role="group" aria-label="作業系統切換"><button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button><button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button></div>
-    </div>
-    <nav class="header-nav"><a href="../index.html#course-map" class="nav-link">課程地圖</a><a href="./02-basics.html" class="nav-link">視角模擬器</a></nav>
-  </header>
-  <main class="container" style="padding:64px 20px 112px;">
-    <div class="soon-card">
-      <span class="soon-badge">即將推出 · 第二階段</span>
-      <h1 class="soon-title">第 4 章：第一個 Prompt（放方塊、改顏色）</h1>
-      <p class="soon-desc">預計時長 10 分鐘。本章將包含：第一個自然語言指令實測、透過材質節點改色、觀察 Blender 畫面變化與小測驗（內容將於 Blender MCP 實測定稿後補齊）。</p>
-      <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
-        <a href="./03-connect-mcp.html" class="btn-secondary">← 回到第 3 章</a>
-        <a href="../index.html#course-map" class="btn-primary">返回課程地圖</a>
+      <div class="progress-wrap">
+        <span class="progress-label">學習進度</span>
+        <div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div>
+        <span class="progress-pct" data-progress-pct>0%</span>
+      </div>
+      <div class="os-switch" role="group" aria-label="作業系統切換">
+        <button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button>
+        <button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button>
       </div>
     </div>
+    <nav class="header-nav">
+      <a href="../index.html#course-map" class="nav-link">課程地圖</a>
+      <a href="./02-basics.html" class="nav-link">視角模擬器</a>
+      <a href="../appendix/prompts.html" class="nav-link">範本庫</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container">
+        <nav class="lesson-breadcrumb" aria-label="麵包屑導覽">
+          <a href="../index.html">首頁</a><span>/</span><span>第 4 章：第一個 Prompt</span>
+        </nav>
+        <div class="lesson-head-row">
+          <div>
+            <div class="lesson-kicker">
+              <span>CHAPTER 04 · 暖身實作</span>
+              <span class="lesson-done-pill" data-lesson-complete-badge="04" hidden>✓ 已完成</span>
+            </div>
+            <h1 class="lesson-title">第一個 Prompt：放方塊、改顏色</h1>
+            <p class="lesson-lead">先別急著蓋整間房子！用 10 分鐘下出你的前三句指令，親眼看見 Antigravity 操控 Blender 變色、放大、新增物件，建立「對話即建模」的手感。</p>
+            <div class="lesson-meta-bar">
+              <span class="lesson-meta-pill">預計時間：10 分鐘</span>
+              <span class="lesson-meta-pill">費用：完全免費</span>
+              <span class="lesson-meta-pill">工具：execute_blender_code + look</span>
+            </div>
+          </div>
+          <button type="button" class="btn-secondary" data-toggle-complete="04" aria-pressed="false">標記本章完成</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson-body container">
+      <div class="chapter-layout">
+        <aside class="chapter-toc lesson-toc-sticky" aria-label="本章目錄">
+          <div class="chapter-toc-title">本章目錄</div>
+          <ul class="chapter-toc-list">
+            <li><a href="#video" class="chapter-toc-item is-active"><span class="toc-dot"></span>4.1 教學影片導覽</a></li>
+            <li><a href="#check" class="chapter-toc-item"><span class="toc-dot"></span>4.2 開口前確認清單</a></li>
+            <li><a href="#step1" class="chapter-toc-item"><span class="toc-dot"></span>4.3 第一句：放好預設方塊</a></li>
+            <li><a href="#step2" class="chapter-toc-item"><span class="toc-dot"></span>4.4 改顏色與大小對比</a></li>
+            <li><a href="#step3" class="chapter-toc-item"><span class="toc-dot"></span>4.5 一次生成多個物件</a></li>
+            <li><a href="#reply" class="chapter-toc-item"><span class="toc-dot"></span>4.6 讀懂 AI 的回覆</a></li>
+            <li><a href="#quiz" class="chapter-toc-item"><span class="toc-dot"></span>4.7 章節小測驗</a></li>
+          </ul>
+          <hr class="lesson-toc-divider" />
+          <a href="./03-connect-mcp.html" class="lesson-toc-nav-link"><span>← 上一章：連接 MCP</span></a>
+          <a href="./05-prompt-craft.html" class="lesson-toc-nav-link"><span>下一章：Prompt 寫作術</span><span>→</span></a>
+        </aside>
+
+        <div class="chapter-main">
+          <section class="lesson-section" id="video" data-video-placeholder>
+            <h2 class="lesson-section-title">4.1 教學影片導覽</h2>
+            <div class="video-placeholder">
+              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 4 章錄製腳本">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
+              </button>
+              <div class="video-caption">影片錄製中 · V4 第一個 Prompt：放方塊與改顏色（約 02:30）</div>
+              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            </div>
+            <div class="video-script-drawer" data-video-script-drawer hidden>
+              <strong>腳本重點（對應 docs/video-scripts.md 的 V4）：</strong>
+              <ul class="lesson-list" style="margin-top:8px;">
+                <li>0:00–0:45 確認 Blender 與 Antigravity 並排，預設場景中有灰色 Cube</li>
+                <li>0:45–1:40 貼上改色與放大指令，觀察 AI 呼叫 <code>execute_blender_code</code> 與 <code>look</code></li>
+                <li>1:40–2:30 新增藍色球體與綠色圓錐，學會讀懂 AI 工具呼叫紀錄</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="check">
+            <h2 class="lesson-section-title">4.2 開口前快速檢查</h2>
+            <ul class="checklist">
+              <li class="checklist-item"><input type="checkbox" id="chk-4a" /><label for="chk-4a">Blender 保持開啟，右側 <strong>MCP for Blender</strong> 已按下 <strong>Connect to MCP server</strong></label></li>
+              <li class="checklist-item"><input type="checkbox" id="chk-4b" /><label for="chk-4b">場景中有預設的 <code>Cube</code>、<code>Light</code>、<code>Camera</code>（沒有也沒關係，請 AI 幫你建一個就好）</label></li>
+              <li class="checklist-item"><input type="checkbox" id="chk-4c" /><label for="chk-4c">把 Blender 右上角顯示模式切到 <strong>Material Preview</strong> 或 <strong>Rendered</strong>，待會改色才會立刻看到</label></li>
+            </ul>
+          </section>
+
+          <section class="lesson-section" id="step1">
+            <h2 class="lesson-section-title">4.3 第一句指令：讓方塊乖乖站在地上</h2>
+            <p class="lesson-prose">Blender 預設方塊中心在原點 <code>(0, 0, 0)</code>，其實有一半埋在地板下面。我們的第一句指令就先請 AI 加一塊灰色地板，並把 2 公尺的方塊底部貼齊地面 <code>Z = 0</code>：</p>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">練習 1：地板與預設方塊</span>
+                <button type="button" class="copy-btn" data-copy-target="ch4-p1">複製指令</button>
+              </div>
+              <pre id="ch4-p1">請幫我在目前場景中新增一塊深灰色地板（Z = 0），把預設的 2 公尺立方體 Cube 底部精準貼齊地板（不要埋進地裡），再用相機視角拍一張畫面給我看。</pre>
+            </div>
+            <div class="lesson-media-frame">
+              <img src="../img/lessons/04-default-cube.png" alt="Blender 實拍：深灰色地板上貼齊站立的 2 公尺灰色預設方塊" />
+              <span class="concept-badge">Blender 5.2.1 實拍：執行練習 1 後的結果</span>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="step2">
+            <h2 class="lesson-section-title">4.4 第二句指令：改顏色與放大 1.5 倍</h2>
+            <p class="lesson-prose">接下來我們把灰色方塊變成 <strong>Blender 橘色</strong>、微帶光澤，並放大到 1.5 倍（同時維持底部貼地）。貼上以下指令：</p>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">練習 2：改色與縮放</span>
+                <button type="button" class="copy-btn" data-copy-target="ch4-p2">複製指令</button>
+              </div>
+              <pre id="ch4-p2">請把 Cube 放大到 1.5 倍（底部一樣要貼齊地板 Z = 0），並幫它套用微光澤的 Blender 橘色材質（Roughness 約 0.35）。完成後請截圖給我看。</pre>
+            </div>
+            <div class="compare-box" data-compare>
+              <div class="compare-head">
+                <span class="compare-title">前後對比：預設灰色方塊 vs. Blender 橘色放大版</span>
+                <span class="compare-hint">左右拖曳滑桿檢視變化</span>
+              </div>
+              <div class="compare-stage has-images">
+                <div class="compare-layer compare-before">
+                  <img class="compare-bg-img" src="../img/lessons/04-default-cube.png" alt="修改前：灰色 2 公尺預設方塊" />
+                  <span class="compare-tag left">修改前：預設灰方塊</span>
+                </div>
+                <div class="compare-layer compare-after">
+                  <img class="compare-bg-img" src="../img/lessons/04-orange-cube.png" alt="修改後：Blender 橘色放大 1.5 倍方塊" />
+                  <span class="compare-tag right">修改後：Blender 橘 × 1.5 倍</span>
+                </div>
+                <div class="compare-divider"><div class="compare-handle" aria-hidden="true">↔</div></div>
+                <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="比較灰色方塊與橘色方塊" />
+              </div>
+              <div class="compare-legend">
+                <div class="compare-legend-item"><strong>修改前：</strong>預設灰色消光材質，邊長 2 公尺，底部貼齊地板。</div>
+                <div class="compare-legend-item is-after"><strong>修改後：</strong>Principled BSDF Base Color 改為橘色、Roughness 0.35，邊長放大為 3 公尺仍穩穩接地。</div>
+              </div>
+            </div>
+            <div class="callout callout-tip">
+              <div>
+                <div class="callout-title">為什麼要強調「記得切到 Rendered 模式」？</div>
+                <p>如果你發現 AI 說「已改成橘色」但畫面還是灰的，別慌！通常是因為你在 Blender 的 Solid 檢視模式，看不到材質節點（<code>BSDF_PRINCIPLED</code>）的真正顏色。按一下右上角最右邊的球體圖示，橘色就會立刻出現！</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="step3">
+            <h2 class="lesson-section-title">4.5 第三句指令：一次新增多個幾何物件</h2>
+            <p class="lesson-prose">只要說清楚「數量、形狀、顏色與相對位置」，AI 也能一次幫你擺好整組物件：</p>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">練習 3：一次新增球體與圓錐</span>
+                <button type="button" class="copy-btn" data-copy-target="ch4-p3">複製指令</button>
+              </div>
+              <pre id="ch4-p3">請在橘色方塊的左側放一顆光滑的藍色球體（半徑約 1 公尺），右側放一個綠色圓錐（高度約 2.3 公尺），三個物件都貼齊地板 Z = 0 且彼此不重疊，完成後截圖給我看。</pre>
+            </div>
+            <div class="lesson-media-frame">
+              <img src="../img/lessons/04-three-shapes.png" alt="Blender 實拍：左邊藍色光滑球體、中間 Blender 橘色方塊、右邊綠色圓錐" />
+              <span class="concept-badge">Blender 5.2.1 實拍：一次擺放三個接地幾何體</span>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="reply">
+            <h2 class="lesson-section-title">4.6 不用看懂程式碼，只要認識這兩個動作名稱</h2>
+            <p class="lesson-prose">每次你送出指令，Antigravity 的對話窗會閃過幾個工具名稱。你完全不必讀懂裡面的 Python，只要認識最常見的這兩個動作：</p>
+            <div class="steps-grid">
+              <div class="step-card">
+                <span class="step-num">1</span>
+                <div>
+                  <div class="step-title">execute_blender_code（AI 動手做）</div>
+                  <p class="step-desc">AI 在你的 Blender 裡執行建立物件、移動位置、改顏色或架燈光的操作，<strong>完全免費</strong>。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">2</span>
+                <div>
+                  <div class="step-title">look（AI 睜眼看結果）</div>
+                  <p class="step-desc">AI 會自己拍一張 Blender 視窗畫面來檢查有沒有浮空或穿牆；如果有問題，它常會主動幫你再修一次。</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="quiz">
+            <h2 class="lesson-section-title">4.7 章節小測驗</h2>
+            <div data-quiz>
+              <script type="application/json">
+                {
+                  "lessonId": "04",
+                  "label": "隨堂小測驗 · 第 4 章",
+                  "questions": [
+                    {
+                      "question": "AI 已經回覆「已把方塊改成橘色」，但你的 Blender 畫面看起來還是灰色，最可能的原因是什麼？",
+                      "options": [
+                        "Blender 檢視模式停在 Solid，還沒切換到 Material Preview 或 Rendered",
+                        "電腦硬碟空間不足",
+                        "沒有購買 generate_3d 點數"
+                      ],
+                      "answer": 0,
+                      "explanation": "Solid 模式只會顯示預設灰模，切到 Material Preview 或 Rendered 檢視球體就能看到真實材質顏色。"
+                    },
+                    {
+                      "question": "在 Antigravity 呼叫紀錄裡看到 `look` 工具，代表 AI 正在做什麼？",
+                      "options": [
+                        "正在刪除你的專案檔案",
+                        "正在拍攝目前 Blender 場景畫面來檢查結果",
+                        "正在幫你上傳作品到付費雲端渲染"
+                      ],
+                      "answer": 1,
+                      "explanation": "`look` 是免費的本機檢視工具，讓 AI 親眼確認物件有沒有擺歪、浮空或過暗。"
+                    }
+                  ]
+                }
+              </script>
+            </div>
+          </section>
+
+          <div class="lesson-pager">
+            <a href="./03-connect-mcp.html" class="btn-secondary">← 上一章：連接 MCP</a>
+            <a href="./05-prompt-craft.html" class="btn-primary">下一章：Prompt 寫作術 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
