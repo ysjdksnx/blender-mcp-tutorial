@@ -7,28 +7,304 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="../assets/main-CpvGS9fb.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/main-WfR71Yyd.css">
+  <script type="module" crossorigin src="../assets/main-nE-IDadC.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-BJgalmWt.css">
 </head>
 <body>
   <header class="site-header">
-    <a href="../index.html" class="brand"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" /><polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" /><polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" /><text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text></svg><span class="brand-name">Blender × AI Agent</span></a>
+    <a href="../index.html" class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
     <div class="header-center">
-      <div class="progress-wrap"><span class="progress-label">學習進度</span><div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div><span class="progress-pct" data-progress-pct>0%</span></div>
-      <div class="os-switch" role="group" aria-label="作業系統切換"><button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button><button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button></div>
-    </div>
-    <nav class="header-nav"><a href="../index.html#course-map" class="nav-link">課程地圖</a><a href="./02-basics.html" class="nav-link">視角模擬器</a></nav>
-  </header>
-  <main class="container" style="padding:64px 20px 112px;">
-    <div class="soon-card">
-      <span class="soon-badge">即將推出 · 第二階段</span>
-      <h1 class="soon-title">第 7 章：修正 AI 結果（對話修正 + 手動 G/R/S）</h1>
-      <p class="soon-desc">預計時長 20 分鐘。將搭配真實 AI 出錯截圖（浮空、比例過大、穿模）與前後對比滑桿，教你如何判斷該用對話修正或手動按 G/R/S 微調。</p>
-      <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
-        <a href="./03-connect-mcp.html" class="btn-secondary">← 回到第 3 章</a>
-        <a href="../index.html#course-map" class="btn-primary">返回課程地圖</a>
+      <div class="progress-wrap">
+        <span class="progress-label">學習進度</span>
+        <div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div>
+        <span class="progress-pct" data-progress-pct>0%</span>
+      </div>
+      <div class="os-switch" role="group" aria-label="作業系統切換">
+        <button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button>
+        <button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button>
       </div>
     </div>
+    <nav class="header-nav">
+      <a href="../index.html#course-map" class="nav-link">課程地圖</a>
+      <a href="./02-basics.html" class="nav-link">視角模擬器</a>
+      <a href="../appendix/shortcuts.html" class="nav-link">快捷鍵表</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container">
+        <nav class="lesson-breadcrumb" aria-label="麵包屑導覽">
+          <a href="../index.html">首頁</a><span>/</span><span>第 7 章：修正 AI 結果</span>
+        </nav>
+        <div class="lesson-head-row">
+          <div>
+            <div class="lesson-kicker">
+              <span>CHAPTER 07 · 除錯與微調</span>
+              <span class="lesson-done-pill" data-lesson-complete-badge="07" hidden>✓ 已完成</span>
+            </div>
+            <h1 class="lesson-title">修正 AI 結果：對話修正 + 手動 G / R / S 微調</h1>
+            <p class="lesson-lead">AI 做出的初版難免會有小瑕疵——這完全正常！本章用真實拍下來的「翻車現場」教你判斷什麼時候用對話叫 AI 修、什麼時候自己按 3 個鍵 2 秒搞定。</p>
+            <div class="lesson-meta-bar">
+              <span class="lesson-meta-pill">預計時間：20 分鐘</span>
+              <span class="lesson-meta-pill">核心技能：G 移動 / R 旋轉 / S 縮放</span>
+            </div>
+          </div>
+          <button type="button" class="btn-secondary" data-toggle-complete="07" aria-pressed="false">標記本章完成</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson-body container">
+      <div class="chapter-layout">
+        <aside class="chapter-toc lesson-toc-sticky" aria-label="本章目錄">
+          <div class="chapter-toc-title">本章目錄</div>
+          <ul class="chapter-toc-list">
+            <li><a href="#video" class="chapter-toc-item is-active"><span class="toc-dot"></span>7.1 教學影片導覽</a></li>
+            <li><a href="#mistakes" class="chapter-toc-item"><span class="toc-dot"></span>7.2 AI 初版三大常見錯誤</a></li>
+            <li><a href="#prompts" class="chapter-toc-item"><span class="toc-dot"></span>7.3 對話修正 Prompt 範本</a></li>
+            <li><a href="#grs" class="chapter-toc-item"><span class="toc-dot"></span>7.4 手動 G / R / S 微調表</a></li>
+            <li><a href="#picker" class="chapter-toc-item"><span class="toc-dot"></span>7.5 互動決策：對話 vs 手調</a></li>
+            <li><a href="#quiz" class="chapter-toc-item"><span class="toc-dot"></span>7.6 章節小測驗</a></li>
+          </ul>
+          <hr class="lesson-toc-divider" />
+          <a href="./06-room-build.html" class="lesson-toc-nav-link"><span>← 上一章：實戰小房間</span></a>
+          <a href="./08-render-export.html" class="lesson-toc-nav-link"><span>下一章：渲染輸出</span><span>→</span></a>
+        </aside>
+
+        <div class="chapter-main">
+          <section class="lesson-section" id="video" data-video-placeholder>
+            <h2 class="lesson-section-title">7.1 教學影片導覽</h2>
+            <div class="video-placeholder">
+              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 7 章錄製腳本">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
+              </button>
+              <div class="video-caption">影片錄製中 · V7 修正 AI 結果：對話修正與 G/R/S 微調（約 04:30）</div>
+              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            </div>
+            <div class="video-script-drawer" data-video-script-drawer hidden>
+              <strong>腳本重點（對應 docs/video-scripts.md 的 V7）：</strong>
+              <ul class="lesson-list" style="margin-top:8px;">
+                <li>0:00–1:15 對照 <code>07-before-mistakes.png</code> 逐一抓出浮空、穿牆、比例過大與冷白硬光</li>
+                <li>1:15–2:30 示範用對話修正整批接地與暖色補光</li>
+                <li>2:30–4:30 在 Blender 中親手點選椅子示範 <code>G + Z</code>、<code>R + Z</code>、<code>S</code> 與復原</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="mistakes">
+            <h2 class="lesson-section-title">7.2 AI 初版三大常見錯誤（實機前後對比）</h2>
+            <div class="steps-grid">
+              <div class="step-card">
+                <span class="step-num">1</span>
+                <div>
+                  <div class="step-title">浮空（懸浮離地）</div>
+                  <p class="step-desc">沒扣掉地毯厚度或模型最低點，導致椅腳與咖啡杯看起來像飄在空中。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">2</span>
+                <div>
+                  <div class="step-title">穿模與比例失真</div>
+                  <p class="step-desc">匯入素材原始單位不同，盆栽放大成巨無霸，或是邊桌一半插進牆壁裡。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">3</span>
+                <div>
+                  <div class="step-title">生硬冷白光</div>
+                  <p class="step-desc">只放一盞冷白點光源（Point Light），造成銳利黑影與冰冷氛圍。</p>
+                </div>
+              </div>
+              <div class="step-card">
+                <span class="step-num">4</span>
+                <div>
+                  <div class="step-title">檢查秘訣：多切視角</div>
+                  <p class="step-desc">別只看單一透視角度！按 <span class="kbd">1</span> 前視圖查浮空、按 <span class="kbd">7</span> 頂視圖查穿牆。</p>
+                </div>
+              </div>
+            </div>
+            <div class="compare-box" data-compare>
+              <div class="compare-head">
+                <span class="compare-title">真實翻車現場 vs. 修正完成</span>
+                <span class="compare-hint">左右拖曳滑桿檢視差異</span>
+              </div>
+              <div class="compare-stage has-images">
+                <div class="compare-layer compare-before">
+                  <img class="compare-bg-img" src="../img/lessons/07-before-mistakes.png" alt="修正前：巨大盆栽擋路、椅子浮空 30cm、邊桌卡牆、冷白單點光" />
+                  <span class="compare-tag left">修正前：AI 初版翻車現場</span>
+                </div>
+                <div class="compare-layer compare-after">
+                  <img class="compare-bg-img" src="../img/lessons/06c-lighting-materials.png" alt="修正後：全部家具比例正確且貼齊表面、暖色光影自然" />
+                  <span class="compare-tag right">修正後：比例接地 + 暖光微調</span>
+                </div>
+                <div class="compare-divider"><div class="compare-handle" aria-hidden="true">↔</div></div>
+                <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="比較修正前與修正後畫面" />
+              </div>
+              <div class="compare-legend">
+                <div class="compare-legend-item"><strong>修正前：</strong>盆栽放大 1.85 倍擋住中央 · 扶手椅浮空 30cm · 邊桌卡入左牆 · 單一冷白硬陰影。</div>
+                <div class="compare-legend-item is-after"><strong>修正後：</strong>所有家具依 bounding box 貼齊地板／地毯／桌面 · 書本整齊歸位 · 改用暖金色窗光與柔和區域補光。</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="prompts">
+            <h2 class="lesson-section-title">7.3 三大對話修正 Prompt 範本</h2>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">範本 A：修復浮空（精準接地）</span>
+                <button type="button" class="copy-btn" data-copy-target="ch7-p1">複製指令</button>
+              </div>
+              <pre id="ch7-p1">目前場景裡有物件浮空。請重新檢查扶手椅、邊桌、書架與桌上杯子的 world_bounding_box 最低點 Z，把落地家具貼齊地板或地毯頂面，桌上物件貼齊桌面頂面，修好後切低角度截圖給我看。</pre>
+            </div>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">範本 B：修復比例失真與穿牆</span>
+                <button type="button" class="copy-btn" data-copy-target="ch7-p2">複製指令</button>
+              </div>
+              <pre id="ch7-p2">這盆中型盆栽太大擋住畫面，而且小邊桌稍微穿進左牆了。請把盆栽縮回真實高度約 0.85 公尺並移到左前方角落；把小邊桌往 +X 方向移出，確保距離左牆至少 25 公分且不與扶手椅重疊。</pre>
+            </div>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">範本 C：修復冷白硬陰影</span>
+                <button type="button" class="copy-btn" data-copy-target="ch7-p3">複製指令</button>
+              </div>
+              <pre id="ch7-p3">現在的光線太冷白且影子太黑。請移除原本刺眼的點光源，改用 3500K 暖色窗外日光搭配窗洞內側 Area Light 柔和補光，並在天花板加一盞低強度暖白漫射光，讓陰影柔和自然。</pre>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="grs">
+            <h2 class="lesson-section-title">7.4 手動 G / R / S 微調速查表</h2>
+            <p class="lesson-prose">有時只差 2 公分或轉 10 度，自己滑鼠點一下比打字更快！先在 3D 視窗<strong>左鍵點選物件</strong>（注意：如果有父物件 Empty，可在右上 Outliner 選 <code>*_Root</code>），再記住這三個字母：</p>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>按鍵</th>
+                    <th>英文記憶 / 功能</th>
+                    <th>進階搭配（鎖軸 / 精準數值）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="kbd">G</span></td>
+                    <td><strong>Grab（移動）</strong></td>
+                    <td>按 <span class="kbd">G</span> 再按 <span class="kbd">Z</span> 只上下移動；按 <span class="kbd">G</span> → <span class="kbd">Shift+Z</span> 只在地板水平移動</td>
+                  </tr>
+                  <tr>
+                    <td><span class="kbd">R</span></td>
+                    <td><strong>Rotate（旋轉）</strong></td>
+                    <td>按 <span class="kbd">R</span> → <span class="kbd">Z</span> → 輸入 <span class="kbd">15</span> → Enter，精準原地轉 15 度</td>
+                  </tr>
+                  <tr>
+                    <td><span class="kbd">S</span></td>
+                    <td><strong>Scale（縮放）</strong></td>
+                    <td>按 <span class="kbd">S</span> → 輸入 <span class="kbd">0.8</span> → Enter，等比例縮小為 80%（再檢查有沒有浮空）</td>
+                  </tr>
+                  <tr>
+                    <td><span class="kbd">右鍵 / Esc</span></td>
+                    <td><strong>取消目前操作</strong></td>
+                    <td>拉歪了還沒點左鍵確認前，按一下右鍵或 Esc 立刻彈回原位</td>
+                  </tr>
+                  <tr>
+                    <td><span class="kbd" data-os-shortcut data-mac="⌘ + Z" data-win="Ctrl + Z">⌘ + Z</span></td>
+                    <td><strong>復原上一步</strong></td>
+                    <td>確認放歪了也不用怕，直接復原就好</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="picker">
+            <h2 class="lesson-section-title">7.5 互動決策練習：該用對話修正，還是手動微調？</h2>
+            <p class="lesson-prose">點選下面四種常見情境，看看資深創作者會怎麼省時間：</p>
+            <div class="practice-frame" data-fix-picker>
+              <div class="fix-picker-btns" role="group" aria-label="選擇修正情境">
+                <button type="button" class="pb-chip" data-fix-case="float" aria-pressed="true">椅子浮空 2 公分</button>
+                <button type="button" class="pb-chip" data-fix-case="palette" aria-pressed="false">想把整個房間改北歐風暖色調</button>
+                <button type="button" class="pb-chip" data-fix-case="angle" aria-pressed="false">單張扶手椅想轉 15 度</button>
+                <button type="button" class="pb-chip" data-fix-case="books" aria-pressed="false">15 本書散在地上要排進書架</button>
+              </div>
+              <div class="fix-result-card" data-fix-result="float">
+                <span class="fix-verdict is-manual">推薦：手動微調（最快 2 秒）</span>
+                <p class="lesson-prose">切到前視圖（<span class="kbd">1</span>），選中椅子父物件 <code>Chair_Root</code>，依序按 <span class="kbd">G</span> → <span class="kbd">Z</span> 輕輕往下拉到剛好碰觸地毯陰影，左鍵確認。</p>
+              </div>
+              <div class="fix-result-card" data-fix-result="palette" hidden>
+                <span class="fix-verdict">推薦：對話修正（一次調多物件）</span>
+                <p class="lesson-prose">需要同時調整牆壁、地毯、窗簾與多盞燈光的色溫，交給 AI 批量處理最有效率：</p>
+                <div class="prompt-box">
+                  <div class="prompt-box-head"><span class="prompt-box-label">建議指令</span><button type="button" class="copy-btn" data-copy-target="fix-p-palette">複製指令</button></div>
+                  <pre id="fix-p-palette">請把房間調整成柔和北歐暖色調：牆面改暖米白、窗簾改霧感鼠尾草綠，並將主燈光色溫調整為 3500K 柔和暖光，保留原本家具位置不要動。</pre>
+                </div>
+              </div>
+              <div class="fix-result-card" data-fix-result="angle" hidden>
+                <span class="fix-verdict is-manual">推薦：手動微調（所見即所得）</span>
+                <p class="lesson-prose">選中椅子後按 <span class="kbd">R</span> → <span class="kbd">Z</span>，移動滑鼠即時看構圖（或直接打 <code>15</code> 按 Enter），完全不用等 AI 跑程式。</p>
+              </div>
+              <div class="fix-result-card" data-fix-result="books" hidden>
+                <span class="fix-verdict">推薦：對話修正（精算層板高度）</span>
+                <p class="lesson-prose">一本一本手動對齊 15 本書太辛苦了，交給 AI 量測書架層板 Z 高度並自動排隊最準確：</p>
+                <div class="prompt-box">
+                  <div class="prompt-box-head"><span class="prompt-box-label">建議指令</span><button type="button" class="copy-btn" data-copy-target="fix-p-books">複製指令</button></div>
+                  <pre id="fix-p-books">請偵測九宮格書架各層板的頂面 Z 高度，把這 15 本書平均分成 3 組，每組 5 本直立排在三個不同格子裡，書背朝外且不穿過隔板。</pre>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="quiz">
+            <h2 class="lesson-section-title">7.6 章節小測驗</h2>
+            <div data-quiz>
+              <script type="application/json">
+                {
+                  "lessonId": "07",
+                  "label": "隨堂小測驗 · 第 7 章",
+                  "questions": [
+                    {
+                      "question": "在 Blender 中想讓扶手椅「只上下移動、不會左右歪掉」，應依序按哪兩個鍵？",
+                      "options": ["G 再按 Z", "R 再按 X", "S 再按 Y"],
+                      "answer": 0,
+                      "explanation": "G 是移動（Grab），Z 是上下垂直軸；合用就能精準貼地不怕滑歪。"
+                    },
+                    {
+                      "question": "不小心把物件拉太遠，還沒按左鍵確認之前想立刻取消，應該按什麼？",
+                      "options": ["右鍵或 Esc", "Enter", "Delete"],
+                      "answer": 0,
+                      "explanation": "變換操作中按滑鼠右鍵或 Esc 都能直接取消並回到原本位置。"
+                    },
+                    {
+                      "question": "下列哪種工作最推薦交給 AI 用「對話修正」而不是手動慢慢調？",
+                      "options": [
+                        "把單一張椅子轉 5 度",
+                        "把 15 本書平均直立排進九宮格書架的三個層板中",
+                        "把邊桌往左推 1 公分"
+                      ],
+                      "answer": 1,
+                      "explanation": "批量計算高度、對齊多個物件或重設整間燈光色溫是 AI 最擅長的；微距單物件用 G/R/S 手調最快。"
+                    }
+                  ]
+                }
+              </script>
+            </div>
+          </section>
+
+          <div class="lesson-pager">
+            <a href="./06-room-build.html" class="btn-secondary">← 上一章：實戰小房間</a>
+            <a href="./08-render-export.html" class="btn-primary">下一章：渲染輸出 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
 </body>
 </html>

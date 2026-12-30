@@ -7,28 +7,246 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="../assets/main-CpvGS9fb.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/main-WfR71Yyd.css">
+  <script type="module" crossorigin src="../assets/main-nE-IDadC.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-BJgalmWt.css">
 </head>
 <body>
   <header class="site-header">
-    <a href="../index.html" class="brand"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" /><polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" /><polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" /><text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text></svg><span class="brand-name">Blender × AI Agent</span></a>
+    <a href="../index.html" class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
     <div class="header-center">
-      <div class="progress-wrap"><span class="progress-label">學習進度</span><div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div><span class="progress-pct" data-progress-pct>0%</span></div>
-      <div class="os-switch" role="group" aria-label="作業系統切換"><button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button><button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button></div>
-    </div>
-    <nav class="header-nav"><a href="../index.html#course-map" class="nav-link">課程地圖</a><a href="./02-basics.html" class="nav-link">視角模擬器</a></nav>
-  </header>
-  <main class="container" style="padding:64px 20px 112px;">
-    <div class="soon-card">
-      <span class="soon-badge">即將推出 · 第二階段</span>
-      <h1 class="soon-title">第 5 章：Prompt 寫作術（積木式互動練習場）</h1>
-      <p class="soon-desc">預計時長 20 分鐘。第二階段將在此嵌入「Prompt 練習場」：提供壞 Prompt 範例，讓學員用物件／尺寸／位置／風格／材質卡片組出好 Prompt，即時評分並提示缺漏要素。</p>
-      <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
-        <a href="./03-connect-mcp.html" class="btn-secondary">← 回到第 3 章</a>
-        <a href="../index.html#course-map" class="btn-primary">返回課程地圖</a>
+      <div class="progress-wrap">
+        <span class="progress-label">學習進度</span>
+        <div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div>
+        <span class="progress-pct" data-progress-pct>0%</span>
+      </div>
+      <div class="os-switch" role="group" aria-label="作業系統切換">
+        <button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button>
+        <button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button>
       </div>
     </div>
+    <nav class="header-nav">
+      <a href="../index.html#course-map" class="nav-link">課程地圖</a>
+      <a href="./02-basics.html" class="nav-link">視角模擬器</a>
+      <a href="../appendix/prompts.html" class="nav-link">範本庫</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container">
+        <nav class="lesson-breadcrumb" aria-label="麵包屑導覽">
+          <a href="../index.html">首頁</a><span>/</span><span>第 5 章：Prompt 寫作術</span>
+        </nav>
+        <div class="lesson-head-row">
+          <div>
+            <div class="lesson-kicker">
+              <span>CHAPTER 05 · 精準溝通</span>
+              <span class="lesson-done-pill" data-lesson-complete-badge="05" hidden>✓ 已完成</span>
+            </div>
+            <h1 class="lesson-title">Prompt 寫作術：五要素積木練習場</h1>
+            <p class="lesson-lead">同樣是請 AI 做房間，說「幫我做一個房間」只會得到隨機比例的方塊。學會用「物件 / 尺寸 / 位置 / 風格 / 材質」五個積木思考，就能一次到位。</p>
+            <div class="lesson-meta-bar">
+              <span class="lesson-meta-pill">預計時間：20 分鐘</span>
+              <span class="lesson-meta-pill">互動練習：積木式 Prompt 練習場</span>
+            </div>
+          </div>
+          <button type="button" class="btn-secondary" data-toggle-complete="05" aria-pressed="false">標記本章完成</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson-body container">
+      <div class="chapter-layout">
+        <aside class="chapter-toc lesson-toc-sticky" aria-label="本章目錄">
+          <div class="chapter-toc-title">本章目錄</div>
+          <ul class="chapter-toc-list">
+            <li><a href="#video" class="chapter-toc-item is-active"><span class="toc-dot"></span>5.1 教學影片導覽</a></li>
+            <li><a href="#five" class="chapter-toc-item"><span class="toc-dot"></span>5.2 Prompt 五要素表格</a></li>
+            <li><a href="#compare" class="chapter-toc-item"><span class="toc-dot"></span>5.3 壞 vs 好 Prompt 對照</a></li>
+            <li><a href="#builder" class="chapter-toc-item"><span class="toc-dot"></span>5.4 互動積木練習場</a></li>
+            <li><a href="#chunking" class="chapter-toc-item"><span class="toc-dot"></span>5.5 一次說完 vs 分步指令</a></li>
+            <li><a href="#quiz" class="chapter-toc-item"><span class="toc-dot"></span>5.6 章節小測驗</a></li>
+          </ul>
+          <hr class="lesson-toc-divider" />
+          <a href="./04-first-prompt.html" class="lesson-toc-nav-link"><span>← 上一章：第一個 Prompt</span></a>
+          <a href="./06-room-build.html" class="lesson-toc-nav-link"><span>下一章：實戰小房間</span><span>→</span></a>
+        </aside>
+
+        <div class="chapter-main">
+          <section class="lesson-section" id="video" data-video-placeholder>
+            <h2 class="lesson-section-title">5.1 教學影片導覽</h2>
+            <div class="video-placeholder">
+              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 5 章錄製腳本">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
+              </button>
+              <div class="video-caption">影片錄製中 · V5 Prompt 寫作術與練習場（約 04:00）</div>
+              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            </div>
+            <div class="video-script-drawer" data-video-script-drawer hidden>
+              <strong>腳本重點（對應 docs/video-scripts.md 的 V5）：</strong>
+              <ul class="lesson-list" style="margin-top:8px;">
+                <li>0:00–1:00 展示「幫我做一個房間」為何容易出現比例錯誤與浮空</li>
+                <li>1:00–2:30 實際操作五要素積木練習場組出 5/5 完整指令</li>
+                <li>2:30–4:00 解釋為何實戰要把大任務拆成 6a → 6b → 6c → 6d</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="five">
+            <h2 class="lesson-section-title">5.2 讓 AI 一次聽懂的五要素</h2>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>要素</th>
+                    <th>你要交代什麼</th>
+                    <th>缺漏時常見災難</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. 物件</strong></td>
+                    <td>明確列出空間與家具品項（如地板、兩面牆、窗洞、扶手椅、邊桌）</td>
+                    <td>AI 只放一個空盒子或亂加不需要的雜物</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. 尺寸</strong></td>
+                    <td>給真實公尺數（如 4×4m、牆高 2.8m、邊桌高 0.55m）</td>
+                    <td>匯入家具比例隨機，盆栽可能比椅子還大</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. 位置</strong></td>
+                    <td>相對關係＋接地條件（貼齊 Z = 0、離牆 25cm、靠窗地毯上）</td>
+                    <td>全部擠在原點、浮空 30cm 或一半穿進牆壁</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. 風格</strong></td>
+                    <td>整體氣氛與光感（溫暖午後咖啡廳、簡約清爽、避免死黑陰影）</td>
+                    <td>燈光太冷白、像審訊室或不同風格大雜燴</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. 材質</strong></td>
+                    <td>顏色與表面質感（消光奶油米色牆、溫潤木地板、微光澤橘色杯子）</td>
+                    <td>全部灰白塑膠感，看起來很假</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="compare">
+            <h2 class="lesson-section-title">5.3 壞 Prompt vs. 好 Prompt 對照</h2>
+            <div class="callouts-grid">
+              <div class="callout callout-warn">
+                <div>
+                  <div class="callout-title">✗ 壞 Prompt（AI 只能用猜的）</div>
+                  <p>「幫我做一個溫馨的小房間，要有椅子、桌子、書架跟燈。」</p>
+                  <p style="margin-top:8px; color:var(--ink-secondary);">缺尺寸、缺貼地規則、缺牆壁方向、缺光線色溫，AI 幾乎一定會把東西疊在一起。</p>
+                </div>
+              </div>
+              <div class="callout callout-tip">
+                <div>
+                  <div class="callout-title">✓ 好 Prompt（條件清楚、容易一次成功）</div>
+                  <p>「建一個 4×4m、牆高 2.8m 的角落空間，左牆開 1.6×1.3m 真實窗洞，木地板上表面貼齊 Z = 0，牆面用消光奶油米色。完成後用相機拍預覽給我。」</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="builder">
+            <h2 class="lesson-section-title">5.4 動手試試看：積木式 Prompt 練習場</h2>
+            <p class="lesson-prose">從最陽春的「幫我做一個房間」開始，點選下方五組積木卡片，把右上角分數集滿 <strong>5 / 5</strong>！組好的 Prompt 也可以直接複製到第 6 章備用。</p>
+            <div class="practice-frame" data-prompt-builder></div>
+          </section>
+
+          <section class="lesson-section" id="chunking">
+            <h2 class="lesson-section-title">5.5 秘訣：別叫 AI 一次蓋完，拆成 4 小步最穩</h2>
+            <p class="lesson-prose">就算你的 Prompt 拿到 5/5，一次塞進 20 件家具與燈光仍然很容易出錯。實戰時我們會照第 6 章的節奏「<strong>做一步、看一眼截圖、滿意再往下走</strong>」：</p>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>步驟</th>
+                    <th>該交代的重點</th>
+                    <th>先檢查什麼再繼續</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>6a 房間外殼</strong></td>
+                    <td>地板、兩面牆、真實窗洞、踢腳板</td>
+                    <td>窗洞有沒有真的挖穿？比例像不像真實房間？</td>
+                  </tr>
+                  <tr>
+                    <td><strong>6b 匯入家具</strong></td>
+                    <td>Poly Haven 免費家具＋bounding box 貼地</td>
+                    <td>有沒有浮空、穿牆、轉錯方向或比例太大？</td>
+                  </tr>
+                  <tr>
+                    <td><strong>6c 材質燈光</strong></td>
+                    <td>暖色窗光、室內柔和補光、檯燈點光</td>
+                    <td>陰影會不會死黑？木頭與牆面顏色夠柔和嗎？</td>
+                  </tr>
+                  <tr>
+                    <td><strong>6d 相機構圖</strong></td>
+                    <td>36–40mm 焦距、對焦扶手椅角落</td>
+                    <td>邊角有沒有拍到地板外的黑邊？主體夠突出嗎？</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="quiz">
+            <h2 class="lesson-section-title">5.6 章節小測驗</h2>
+            <div data-quiz>
+              <script type="application/json">
+                {
+                  "lessonId": "05",
+                  "label": "隨堂小測驗 · 第 5 章",
+                  "questions": [
+                    {
+                      "question": "如果 Prompt 漏掉了「尺寸」與「位置（貼齊 Z = 0）」，最容易發生什麼狀況？",
+                      "options": [
+                        "Blender 會自動付費升級",
+                        "家具比例失真、浮在空中或穿進牆壁裡",
+                        "電腦字體會變成英文"
+                      ],
+                      "answer": 1,
+                      "explanation": "明確寫出公尺尺寸與 world_bounding_box 貼齊 Z = 0，是避免比例爆炸與浮空的關鍵。"
+                    },
+                    {
+                      "question": "製作整個小房間場景時，哪種下指令方式最穩定？",
+                      "options": [
+                        "拆成牆地窗 → 家具 → 燈光材質 → 相機四步，每步看截圖確認",
+                        "寫成 2000 字一次全部要求 AI 做完",
+                        "只打「做漂亮一點」讓 AI 重抽 20 次"
+                      ],
+                      "answer": 0,
+                      "explanation": "分段執行才能在每一步立刻發現小問題並修正，避免後期所有錯誤疊在一起。"
+                    }
+                  ]
+                }
+              </script>
+            </div>
+          </section>
+
+          <div class="lesson-pager">
+            <a href="./04-first-prompt.html" class="btn-secondary">← 上一章：第一個 Prompt</a>
+            <a href="./06-room-build.html" class="btn-primary">下一章：實戰小房間 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
 </body>
 </html>

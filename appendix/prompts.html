@@ -3,31 +3,149 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>附錄：Prompt 範本庫 — Blender × AI Agent 3D 建模入門課</title>
+  <title>附錄 B：Prompt 範本庫 — Blender × AI Agent 3D 建模入門課</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="../assets/main-CpvGS9fb.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/main-WfR71Yyd.css">
+  <script type="module" crossorigin src="../assets/main-nE-IDadC.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-BJgalmWt.css">
 </head>
 <body>
   <header class="site-header">
-    <a href="../index.html" class="brand"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" /><polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" /><polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" /><text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text></svg><span class="brand-name">Blender × AI Agent</span></a>
+    <a href="../index.html" class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
     <div class="header-center">
       <div class="progress-wrap"><span class="progress-label">學習進度</span><div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div><span class="progress-pct" data-progress-pct>0%</span></div>
       <div class="os-switch" role="group" aria-label="作業系統切換"><button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button><button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button></div>
     </div>
-    <nav class="header-nav"><a href="../index.html#course-map" class="nav-link">課程地圖</a><a href="./troubleshooting.html" class="nav-link">排錯指引</a><a href="./shortcuts.html" class="nav-link">快捷鍵表</a></nav>
+    <nav class="header-nav">
+      <a href="../index.html#course-map" class="nav-link">課程地圖</a>
+      <a href="./troubleshooting.html" class="nav-link">排錯指引</a>
+      <a href="./shortcuts.html" class="nav-link">快捷鍵表</a>
+    </nav>
   </header>
-  <main class="container" style="padding:64px 20px 112px;">
-    <div class="soon-card">
-      <span class="soon-badge">附錄骨架 · 第二階段擴充</span>
-      <h1 class="soon-title">附錄 B：Prompt 範本庫</h1>
-      <p class="soon-desc">將依據實際以 Blender MCP 建房子的 <code>docs/prompts-log.md</code> 整理出一鍵複製的空間、材質、燈光與修正 Prompt 範本。</p>
-      <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
-        <a href="../index.html#course-map" class="btn-primary">返回課程地圖</a>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container">
+        <nav class="lesson-breadcrumb" aria-label="麵包屑導覽">
+          <a href="../index.html">首頁</a><span>/</span><span>附錄 B：Prompt 範本庫</span>
+        </nav>
+        <div class="lesson-head-row">
+          <div>
+            <div class="lesson-kicker"><span>APPENDIX B · 一鍵複製</span></div>
+            <h1 class="lesson-title">Prompt 範本庫（全部經 Blender 5.2.1 實測）</h1>
+            <p class="lesson-lead">彙整第 3–9 章所有定稿指令，照著流程點一下「複製指令」貼進 Antigravity，就能穩定再現相同品質的 3D 小房間。</p>
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <section class="lesson-body container">
+      <div class="chapter-layout">
+        <aside class="chapter-toc lesson-toc-sticky" aria-label="附錄目錄">
+          <div class="chapter-toc-title">附錄 B 目錄</div>
+          <ul class="chapter-toc-list">
+            <li><a href="#verify" class="chapter-toc-item is-active"><span class="toc-dot"></span>連線驗證與暖身</a></li>
+            <li><a href="#room" class="chapter-toc-item"><span class="toc-dot"></span>空間與家具（6a–6b）</a></li>
+            <li><a href="#light" class="chapter-toc-item"><span class="toc-dot"></span>燈光與相機（6c–6d）</a></li>
+            <li><a href="#fix" class="chapter-toc-item"><span class="toc-dot"></span>錯誤修正（第 7 章）</a></li>
+            <li><a href="#export" class="chapter-toc-item"><span class="toc-dot"></span>渲染、匯出與選修</a></li>
+          </ul>
+          <hr class="lesson-toc-divider" />
+          <a href="./troubleshooting.html" class="lesson-toc-nav-link"><span>← 附錄 A：排錯指引</span></a>
+          <a href="./shortcuts.html" class="lesson-toc-nav-link"><span>附錄 C：快捷鍵表</span><span>→</span></a>
+        </aside>
+
+        <div class="chapter-main">
+          <section class="lesson-section" id="verify">
+            <h2 class="lesson-section-title">連線驗證與暖身練習</h2>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">第 3 章 · 檢查 MCP 連線與免費素材庫</span><button type="button" class="copy-btn" data-copy-target="ap-p1">複製指令</button></div>
+              <pre id="ap-p1">請幫我檢查 Blender MCP 的連線狀態、目前使用的 Blender 版本、確認 Poly Haven 免費素材庫是否已開啟，並列出目前場景裡所有的物件。</pre>
+            </div>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">第 4 章 · 第一個橘色放大方塊</span><button type="button" class="copy-btn" data-copy-target="ap-p2">複製指令</button></div>
+              <pre id="ap-p2">請把 Cube 放大到 1.5 倍（底部一樣要貼齊地板 Z = 0），並幫它套用微光澤的 Blender 橘色材質（Roughness 約 0.35）。完成後請截圖給我看。</pre>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="room">
+            <h2 class="lesson-section-title">空間外殼與免費家具匯入（6a–6b）</h2>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">步驟 6a · 4×4m 房間外殼與真實窗洞</span><button type="button" class="copy-btn" data-copy-target="ap-p3">複製指令</button></div>
+              <pre id="ap-p3">請先清空預設場景，幫我建立一個 4×4 公尺、牆高 2.8 公尺的小房間角落：
+1. 地板：深淺交錯的溫潤木條地板，上表面貼齊 Z = 0。
+2. 牆壁：後方（+Y）與左側（-X）兩面奶油米色牆壁，底部加上白色踢腳板。
+3. 窗戶：在左牆中央偏上挖出一個 1.6×1.3 公尺的真實窗洞（不要只貼方塊在牆上），加上白色窗框、十字窗欞與窗台板。
+完成後請先架設一盞基本日光與相機拍一張預覽給我看。</pre>
+            </div>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">步驟 6b · 匯入 Poly Haven 免費家具並接地</span><button type="button" class="copy-btn" data-copy-target="ap-p4">複製指令</button></div>
+              <pre id="ap-p4">請從 Poly Haven 免費素材庫搜尋並匯入以下 1k 解析度家具，建立各自的父物件方便之後微調，並依照 world_bounding_box 把所有家具貼齊地板或桌面（不可浮空或穿牆）：
+1. 一張木框單人扶手椅，放在窗邊地毯上，微朝房間中心旋轉。
+2. 一張木頭小邊桌，放在扶手椅左側靠窗位置（離牆至少 25 公分）。
+3. 一盞工業風小檯燈與一個橘色馬克杯組，精準貼齊放在小邊桌桌面上。
+4. 一座木製九宮格展示書架，背面貼齊後牆踢腳板，並在三個格子內整齊擺放約 15 本書，書架頂端放一盆小型多肉植物。
+5. 一盆中型陶盆植物放在左前方陽光角落，再幫窗戶加上鼠尾草綠窗簾、地毯與後牆簡約畫框。</pre>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="light">
+            <h2 class="lesson-section-title">燈光與相機構圖（6c–6d）</h2>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">步驟 6c · 暖色自然窗光與柔和補光</span><button type="button" class="copy-btn" data-copy-target="ap-p5">複製指令</button></div>
+              <pre id="ap-p5">目前只有一盞太陽燈，室內陰影太暗。請幫我調整成溫暖療癒的午後咖啡廳光線：
+1. 窗外主光（Sun）：暖金色（約 3500K），斜射進左窗，並確認窗外背景板不擋光。
+2. 窗戶補光（Area Light）：在窗洞內側加一盞 1.5×1.2m 的暖白區域光往室內柔和補光。
+3. 室內環境漫射：在天花板與相機側各加一盞大面積低強度柔和補光，消除死黑陰影但保留立體感。
+4. 檯燈點光：在檯燈燈泡位置加一盞暖橘色 Point Light 並讓燈泡微發光。</pre>
+            </div>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">步驟 6d · 36–40mm 相機取景</span><button type="button" class="copy-btn" data-copy-target="ap-p6">複製指令</button></div>
+              <pre id="ap-p6">請幫我調整場景相機：設為 36–40mm 焦距，從右前方往窗邊扶手椅與小邊桌角落拍攝，讓橘色咖啡杯、扶手椅、窗戶與書架都有完整構圖，且畫面四角剛好填滿房間內景，不要拍到地板外的黑邊。完成後用相機視角截圖給我。</pre>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="fix">
+            <h2 class="lesson-section-title">錯誤修正（第 7 章）</h2>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">修正浮空與穿牆</span><button type="button" class="copy-btn" data-copy-target="ap-p7">複製指令</button></div>
+              <pre id="ap-p7">目前場景裡有物件浮空或比例過大。請檢查所有家具父物件的 world_bounding_box：落地家具貼齊地板或地毯頂面，桌上物件貼齊桌面頂面，並確認邊桌離左牆至少 25 公分。修好後切低角度截圖給我看。</pre>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="export">
+            <h2 class="lesson-section-title">本機渲染、匯出與選修（第 8–9 章）</h2>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">第 8 章 · 本機 Eevee 渲染</span><button type="button" class="copy-btn" data-copy-target="ap-p8">複製指令</button></div>
+              <pre id="ap-p8">請使用本機 BLENDER_EEVEE 引擎幫我渲染最終成品圖：解析度設為 1600×1000（100%）、取樣數 64 samples、格式 PNG，輸出儲存到桌面的 final-render.png。不要使用付費雲端渲染。</pre>
+            </div>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">第 8 章 · 瘦身並匯出 .blend / .glb</span><button type="button" class="copy-btn" data-copy-target="ap-p9">複製指令</button></div>
+              <pre id="ap-p9">請先清除場景裡未使用的孤兒材質與貼圖資料（orphans_purge），壓縮存檔一份 cozy-room.blend；接著將可見物件匯出為 room.glb，貼圖改用 JPEG（品質 85）壓縮以縮小檔案體積。</pre>
+            </div>
+            <div class="prompt-box">
+              <div class="prompt-box-head"><span class="prompt-box-label">第 9 章選修 · generate_3d 防呆確認</span><button type="button" class="copy-btn" data-copy-target="ap-p10">複製指令</button></div>
+              <pre id="ap-p10">請先不要直接執行，先幫我確認免費素材庫 Poly Haven 有沒有「柴犬造型陶瓷馬克杯」。如果找不到且你準備使用 generate_3d，請先告訴我會使用哪個服務、預計耗時並等我確認同意後再生成。未來匯入後請將最大邊縮放到 0.12 公尺（target_size），並依 world_bounding_box 貼齊小邊桌桌面。</pre>
+            </div>
+          </section>
+
+          <div class="lesson-pager">
+            <a href="./troubleshooting.html" class="btn-secondary">← 附錄 A：排錯指引</a>
+            <a href="./shortcuts.html" class="btn-primary">前往附錄 C：快捷鍵表 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
 </body>
 </html>

@@ -7,28 +7,275 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="../assets/main-CpvGS9fb.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/main-WfR71Yyd.css">
+  <script type="module" crossorigin src="../assets/main-nE-IDadC.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-BJgalmWt.css">
 </head>
 <body>
   <header class="site-header">
-    <a href="../index.html" class="brand"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" /><polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" /><polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" /><text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text></svg><span class="brand-name">Blender × AI Agent</span></a>
+    <a href="../index.html" class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
     <div class="header-center">
-      <div class="progress-wrap"><span class="progress-label">學習進度</span><div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div><span class="progress-pct" data-progress-pct>0%</span></div>
-      <div class="os-switch" role="group" aria-label="作業系統切換"><button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button><button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button></div>
-    </div>
-    <nav class="header-nav"><a href="../index.html#course-map" class="nav-link">課程地圖</a><a href="./02-basics.html" class="nav-link">視角模擬器</a></nav>
-  </header>
-  <main class="container" style="padding:64px 20px 112px;">
-    <div class="soon-card">
-      <span class="soon-badge">即將推出 · 第二階段</span>
-      <h1 class="soon-title">第 6 章：實戰小房間（6a–6d）</h1>
-      <p class="soon-desc">預計時長 45 分鐘。分為 6a 牆／地板／窗洞、6b 匯入免費家具並校正比例、6c 材質與暖色燈光、6d 相機構圖。待 Blender MCP 實拍截圖與 prompts-log.md 完成後開放。</p>
-      <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
-        <a href="./03-connect-mcp.html" class="btn-secondary">← 回到第 3 章</a>
-        <a href="../index.html#course-map" class="btn-primary">返回課程地圖</a>
+      <div class="progress-wrap">
+        <span class="progress-label">學習進度</span>
+        <div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div>
+        <span class="progress-pct" data-progress-pct>0%</span>
+      </div>
+      <div class="os-switch" role="group" aria-label="作業系統切換">
+        <button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button>
+        <button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button>
       </div>
     </div>
+    <nav class="header-nav">
+      <a href="../index.html#course-map" class="nav-link">課程地圖</a>
+      <a href="./02-basics.html" class="nav-link">視角模擬器</a>
+      <a href="../appendix/prompts.html" class="nav-link">範本庫</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container">
+        <nav class="lesson-breadcrumb" aria-label="麵包屑導覽">
+          <a href="../index.html">首頁</a><span>/</span><span>第 6 章：實戰小房間</span>
+        </nav>
+        <div class="lesson-head-row">
+          <div>
+            <div class="lesson-kicker">
+              <span>CHAPTER 06 · 核心實戰</span>
+              <span class="lesson-done-pill" data-lesson-complete-badge="06" hidden>✓ 已完成</span>
+            </div>
+            <h1 class="lesson-title">實戰小房間（6a–6d）：從空地到暖光角落</h1>
+            <p class="lesson-lead">本章全部使用我們在 Blender 5.2.1 實測通過的定稿 Prompt 與真實截圖。照著 6a → 6b → 6c → 6d 依序複製貼上，你就能親手完成全程免費的畢業作品。</p>
+            <div class="lesson-meta-bar">
+              <span class="lesson-meta-pill">預計時間：45 分鐘</span>
+              <span class="lesson-meta-pill">費用：0 點數 / 全免費</span>
+              <span class="lesson-meta-pill">素材庫：Poly Haven CC0</span>
+            </div>
+          </div>
+          <button type="button" class="btn-secondary" data-toggle-complete="06" aria-pressed="false">標記本章完成</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson-body container">
+      <div class="chapter-layout">
+        <aside class="chapter-toc lesson-toc-sticky" aria-label="本章目錄">
+          <div class="chapter-toc-title">本章目錄</div>
+          <ul class="chapter-toc-list">
+            <li><a href="#video" class="chapter-toc-item is-active"><span class="toc-dot"></span>6.1 教學影片與前置檢查</a></li>
+            <li><a href="#s6a" class="chapter-toc-item"><span class="toc-dot"></span>6a 建立 4×4m 房間外殼</a></li>
+            <li><a href="#s6b" class="chapter-toc-item"><span class="toc-dot"></span>6b 匯入 Poly Haven 家具</a></li>
+            <li><a href="#s6c" class="chapter-toc-item"><span class="toc-dot"></span>6c 暖色窗光與補光</a></li>
+            <li><a href="#s6d" class="chapter-toc-item"><span class="toc-dot"></span>6d 36–40mm 相機構圖</a></li>
+            <li><a href="#quiz" class="chapter-toc-item"><span class="toc-dot"></span>6.6 章節小測驗</a></li>
+          </ul>
+          <hr class="lesson-toc-divider" />
+          <a href="./05-prompt-craft.html" class="lesson-toc-nav-link"><span>← 上一章：Prompt 寫作術</span></a>
+          <a href="./07-fix-ai.html" class="lesson-toc-nav-link"><span>下一章：修正 AI 結果</span><span>→</span></a>
+        </aside>
+
+        <div class="chapter-main">
+          <section class="lesson-section" id="video" data-video-placeholder>
+            <h2 class="lesson-section-title">6.1 教學影片與開工前檢查</h2>
+            <div class="video-placeholder">
+              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 6 章錄製腳本">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
+              </button>
+              <div class="video-caption">影片錄製中 · V6a–6d 實戰小房間全流程（4 支短片，共約 16:00）</div>
+              <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            </div>
+            <div class="video-script-drawer" data-video-script-drawer hidden>
+              <strong>腳本重點（對應 docs/video-scripts.md 的 V6a–6d）：</strong>
+              <ul class="lesson-list" style="margin-top:8px;">
+                <li>V6a：清空預設場景，建立木條地板、兩面米色牆壁與左牆真實窗洞</li>
+                <li>V6b：勾選 Poly Haven，搜尋匯入免費家具並依 bounding box 貼齊地板與桌面</li>
+                <li>V6c：調整暖金色太陽主光、窗戶 Area 補光、室內漫射與檯燈點光</li>
+                <li>V6d：微調 36–40mm 相機焦距與角度，確認四角不露黑邊</li>
+              </ul>
+            </div>
+            <div class="callout callout-warn">
+              <div>
+                <div class="callout-title">開工前必確認：Poly Haven 是否已打勾？</div>
+                <p>按 <span class="kbd">N</span> 展開 Blender 右側 <strong>MCP for Blender</strong> 分頁，確認 <strong>Poly Haven</strong> 已勾選且已按 <strong>Connect to MCP server</strong>。另外記得每完成一小步就按 <span class="kbd" data-os-shortcut data-mac="⌘ + S" data-win="Ctrl + S">⌘ + S</span> 存檔！</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="s6a">
+            <h2 class="lesson-section-title">6a 建立 4×4m 房間外殼（地板、兩面牆、真實窗洞）</h2>
+            <p class="lesson-prose">先把舞台搭穩。我們明確要求 AI 挖出「真實窗洞」而非貼一塊發光方塊，這樣待會陽光才照得進房間。</p>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">定稿 PROMPT · 步驟 6a</span>
+                <button type="button" class="copy-btn" data-copy-target="ch6-p6a">複製指令</button>
+              </div>
+              <pre id="ch6-p6a">請先清空預設場景，幫我建立一個 4×4 公尺、牆高 2.8 公尺的小房間角落：
+1. 地板：深淺交錯的溫潤木條地板，上表面貼齊 Z = 0。
+2. 牆壁：後方（+Y）與左側（-X）兩面奶油米色牆壁，底部加上白色踢腳板。
+3. 窗戶：在左牆中央偏上挖出一個 1.6×1.3 公尺的真實窗洞（不要只貼方塊在牆上），加上白色窗框、十字窗欞與窗台板。
+完成後請先架設一盞基本日光與相機拍一張預覽給我看。</pre>
+            </div>
+            <div class="lesson-media-frame">
+              <img src="../img/lessons/06a-room-shell.png" alt="步驟 6a 實拍：4x4 公尺木地板、兩面米色牆壁、踢腳板與左牆真實窗洞" />
+              <span class="concept-badge">Blender 5.2.1 實拍：步驟 6a 房間外殼</span>
+            </div>
+            <div class="callout callout-tip">
+              <div>
+                <div class="callout-title">實戰小踩坑提醒</div>
+                <p>如果你發現陽光被窗外的天空背景板擋住了（像上圖室內暗暗的），在 6c 時請 AI 把背景板的 <code>visible_shadow</code> 設為關閉，暖光就會立刻透進來。</p>
+              </div>
+            </div>
+            <ul class="checklist">
+              <li class="checklist-item"><input type="checkbox" id="chk-6a1" /><label for="chk-6a1">木地板上表面位於 <code>Z = 0</code>，牆角有白色踢腳板</label></li>
+              <li class="checklist-item"><input type="checkbox" id="chk-6a2" /><label for="chk-6a2">左側牆壁有真實貫穿的窗洞、窗框、十字窗欞與窗台</label></li>
+            </ul>
+          </section>
+
+          <section class="lesson-section" id="s6b">
+            <h2 class="lesson-section-title">6b 匯入 Poly Haven 免費家具並貼齊地面</h2>
+            <p class="lesson-prose">不需要從零捏沙發或盆栽！讓 AI 直接從 <strong>Poly Haven CC0 免費素材庫</strong>抓 1k 解析度家具（載入快、畫質已經夠漂亮），並搭配簡單程式小物件（地毯、窗簾、橘色馬克杯、掛畫）。</p>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">定稿 PROMPT · 步驟 6b</span>
+                <button type="button" class="copy-btn" data-copy-target="ch6-p6b">複製指令</button>
+              </div>
+              <pre id="ch6-p6b">請從 Poly Haven 免費素材庫搜尋並匯入以下 1k 解析度家具，建立各自的父物件方便之後微調，並依照 world_bounding_box 把所有家具貼齊地板或桌面（不可浮空或穿牆）：
+1. 一張木框單人扶手椅，放在窗邊地毯上，微朝房間中心旋轉。
+2. 一張木頭小邊桌，放在扶手椅左側靠窗位置（離牆至少 25 公分）。
+3. 一盞工業風小檯燈與一個橘色馬克杯組，精準貼齊放在小邊桌桌面上。
+4. 一座木製九宮格展示書架，背面貼齊後牆踢腳板，並在三個格子內整齊擺放約 15 本書，書架頂端放一盆小型多肉植物。
+5. 一盆中型陶盆植物放在左前方陽光角落，再幫窗戶加上鼠尾草綠窗簾、地毯與後牆簡約畫框。</pre>
+            </div>
+            <div class="lesson-media-frame">
+              <img src="../img/lessons/06b-furniture-placed.png" alt="步驟 6b 實拍：匯入後的扶手椅、小邊桌、檯燈、馬克杯、書架、書本與盆栽" />
+              <span class="concept-badge">Blender 5.2.1 實拍：步驟 6b 家具已匯入並貼地</span>
+            </div>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>家具角色</th>
+                    <th>Poly Haven 素材 ID</th>
+                    <th>真實尺寸 (W × D × H)</th>
+                    <th>授權</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>單人扶手椅</td><td><code>modern_arm_chair_01</code></td><td>0.82m × 0.99m × 1.02m</td><td>CC0 免費</td></tr>
+                  <tr><td>木質小邊桌</td><td><code>side_table_01</code></td><td>0.55m × 0.45m × 0.55m</td><td>CC0 免費</td></tr>
+                  <tr><td>九宮格木書架</td><td><code>wooden_display_shelves_01</code></td><td>1.08m × 0.37m × 1.56m</td><td>CC0 免費</td></tr>
+                  <tr><td>中型觀葉盆栽</td><td><code>potted_plant_02</code></td><td>0.70m × 0.66m × 0.84m</td><td>CC0 免費</td></tr>
+                  <tr><td>小型多肉盆栽</td><td><code>potted_plant_04</code></td><td>0.17m × 0.19m × 0.27m</td><td>CC0 免費</td></tr>
+                  <tr><td>關節小檯燈</td><td><code>industrial_pipe_lamp</code></td><td>0.18m × 0.26m × 0.36m</td><td>CC0 免費</td></tr>
+                  <tr><td>裝飾書本組</td><td><code>decorative_book_set_01</code></td><td>精簡保留 15 本排入格子</td><td>CC0 免費</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul class="checklist">
+              <li class="checklist-item"><input type="checkbox" id="chk-6b1" /><label for="chk-6b1">切到頂視圖（<span class="kbd">7</span>）檢查：家具彼此不穿模、邊桌未卡進牆壁</label></li>
+              <li class="checklist-item"><input type="checkbox" id="chk-6b2" /><label for="chk-6b2">切到前視圖（<span class="kbd">1</span>）低角度檢查：椅腳、書架與桌上的杯子都有貼齊表面</label></li>
+            </ul>
+          </section>
+
+          <section class="lesson-section" id="s6c">
+            <h2 class="lesson-section-title">6c 暖色自然窗光、區域補光與檯燈點光</h2>
+            <p class="lesson-prose">步驟 6b 只有一盞太陽燈，背光處還是偏暗。現在透過三層柔和光線，讓房間立刻有「午後療癒咖啡廳」的質感：</p>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">定稿 PROMPT · 步驟 6c</span>
+                <button type="button" class="copy-btn" data-copy-target="ch6-p6c">複製指令</button>
+              </div>
+              <pre id="ch6-p6c">目前只有一盞太陽燈，室內陰影太暗。請幫我調整成溫暖療癒的午後咖啡廳光線：
+1. 窗外主光（Sun）：暖金色（約 3500K），斜射進左窗，並確認窗外背景板不擋光。
+2. 窗戶補光（Area Light）：在窗洞內側加一盞 1.5×1.2m 的暖白區域光往室內柔和補光。
+3. 室內環境漫射：在天花板與相機側各加一盞大面積低強度柔和補光，消除死黑陰影但保留立體感。
+4. 檯燈點光：在檯燈燈泡位置加一盞暖橘色 Point Light 並讓燈泡微發光。</pre>
+            </div>
+            <div class="lesson-media-frame">
+              <img src="../img/lessons/06c-lighting-materials.png" alt="步驟 6c 實拍：加入暖色窗戶補光與檯燈點光後的溫潤小房間" />
+              <span class="concept-badge">Blender 5.2.1 實拍：步驟 6c 暖色窗光與補光</span>
+            </div>
+            <ul class="checklist">
+              <li class="checklist-item"><input type="checkbox" id="chk-6c1" /><label for="chk-6c1">黑色皮椅椅背與盆栽葉片仍看得出細節，沒有死黑區塊</label></li>
+              <li class="checklist-item"><input type="checkbox" id="chk-6c2" /><label for="chk-6c2">地板木紋與米色牆面呈現溫暖微黃的午後色調</label></li>
+            </ul>
+          </section>
+
+          <section class="lesson-section" id="s6d">
+            <h2 class="lesson-section-title">6d 36–40mm 相機構圖取景</h2>
+            <p class="lesson-prose">最後調整相機，就像幫房間拍雜誌封面一樣！把焦距設在 36–40mm 最接近人眼看室內角落的舒服透視：</p>
+            <div class="prompt-box">
+              <div class="prompt-box-head">
+                <span class="prompt-box-label">定稿 PROMPT · 步驟 6d</span>
+                <button type="button" class="copy-btn" data-copy-target="ch6-p6d">複製指令</button>
+              </div>
+              <pre id="ch6-p6d">請幫我調整場景相機：設為 36–40mm 焦距，從右前方往窗邊扶手椅與小邊桌角落拍攝，讓橘色咖啡杯、扶手椅、窗戶與書架都有完整構圖，且畫面四角剛好填滿房間內景，不要拍到地板外的黑邊。完成後用相機視角截圖給我。</pre>
+            </div>
+            <div class="lesson-media-frame">
+              <img src="../img/lessons/06d-camera-closeup.png" alt="步驟 6d 實拍：36–40mm 相機取景扶手椅、邊桌檯燈與橘色馬克杯近景" />
+              <span class="concept-badge">Blender 5.2.1 實拍：步驟 6d 近景特寫構圖</span>
+            </div>
+            <ul class="checklist">
+              <li class="checklist-item"><input type="checkbox" id="chk-6d1" /><label for="chk-6d1">按數字鍵 <span class="kbd">0</span> 進相機視角，確認四角沒有拍到房間外的空背景</label></li>
+              <li class="checklist-item"><input type="checkbox" id="chk-6d2" /><label for="chk-6d2">按下 <span class="kbd" data-os-shortcut data-mac="⌘ + S" data-win="Ctrl + S">⌘ + S</span> 存檔，若發現有小歪斜或浮空，下一章馬上教你修！</label></li>
+            </ul>
+          </section>
+
+          <section class="lesson-section" id="quiz">
+            <h2 class="lesson-section-title">6.6 章節小測驗</h2>
+            <div data-quiz>
+              <script type="application/json">
+                {
+                  "lessonId": "06",
+                  "label": "隨堂小測驗 · 第 6 章",
+                  "questions": [
+                    {
+                      "question": "在步驟 6a 為什麼要強調「挖出真實窗洞，不要只貼方塊」？",
+                      "options": [
+                        "因為窗洞有真的挖穿，窗外太陽光才能自然斜射進室內形成窗格光影",
+                        "為了讓檔案變得越大越好",
+                        "因為 Blender 不能建立方塊"
+                      ],
+                      "answer": 0,
+                      "explanation": "真實窗洞讓光線自然穿過窗欞，立體感與氛圍會比單純貼發光方塊逼真很多。"
+                    },
+                    {
+                      "question": "步驟 6b 從 Poly Haven 匯入免費家具時，推薦優先選擇哪種貼圖解析度？",
+                      "options": ["8k（檔案極大容易卡頓）", "1k（下載快、畫質在室內景已非常清晰）", "沒有貼圖的純黑檔案"],
+                      "answer": 1,
+                      "explanation": "1k 解析度兼具下載速度、流暢度與清楚的質感，特別適合新手與後續匯出網頁 `.glb`。"
+                    },
+                    {
+                      "question": "步驟 6c 加入窗戶內側 Area Light 與低強度環境補光的主要目的為何？",
+                      "options": [
+                        "讓畫面完全變白看不見影子",
+                        "消除背光處的死黑陰影，讓暗部家具與植物仍保留立體細節",
+                        "讓渲染引擎自動從 Eevee 切換到雲端付費渲染"
+                      ],
+                      "answer": 1,
+                      "explanation": "多層柔和補光能模擬真實牆面的漫反射，讓房間溫暖通透又有層次。"
+                    }
+                  ]
+                }
+              </script>
+            </div>
+          </section>
+
+          <div class="lesson-pager">
+            <a href="./05-prompt-craft.html" class="btn-secondary">← 上一章：Prompt 寫作術</a>
+            <a href="./07-fix-ai.html" class="btn-primary">下一章：修正 AI 結果 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
 </body>
 </html>

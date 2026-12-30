@@ -3,32 +3,142 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>附錄：快捷鍵表 — Blender × AI Agent 3D 建模入門課</title>
+  <title>附錄 C：快捷鍵表 — Blender × AI Agent 3D 建模入門課</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="../assets/main-CpvGS9fb.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/main-WfR71Yyd.css">
+  <script type="module" crossorigin src="../assets/main-nE-IDadC.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-BJgalmWt.css">
 </head>
 <body>
   <header class="site-header">
-    <a href="../index.html" class="brand"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" /><polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" /><polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" /><text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text></svg><span class="brand-name">Blender × AI Agent</span></a>
+    <a href="../index.html" class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <polygon points="13,2 23,7.5 13,13 3,7.5" fill="#e87d0d" />
+        <polygon points="3,7.5 13,13 13,24 3,18.5" fill="#c96a08" />
+        <polygon points="23,7.5 13,13 13,24 23,18.5" fill="#e87d0d" opacity="0.88" />
+        <text x="13" y="10.2" text-anchor="middle" fill="#ffffff" font-family="Noto Sans TC, sans-serif" font-size="9" font-weight="700">B</text>
+      </svg>
+      <span class="brand-name">Blender × AI Agent</span>
+    </a>
     <div class="header-center">
       <div class="progress-wrap"><span class="progress-label">學習進度</span><div class="progress-track"><div class="progress-fill" data-progress-fill style="width: 0%"></div></div><span class="progress-pct" data-progress-pct>0%</span></div>
       <div class="os-switch" role="group" aria-label="作業系統切換"><button type="button" class="os-btn" data-os-btn="mac" aria-pressed="true">macOS</button><button type="button" class="os-btn" data-os-btn="win" aria-pressed="false">Windows</button></div>
     </div>
-    <nav class="header-nav"><a href="../index.html#course-map" class="nav-link">課程地圖</a><a href="./troubleshooting.html" class="nav-link">排錯指引</a><a href="./prompts.html" class="nav-link">Prompt 範本庫</a></nav>
+    <nav class="header-nav">
+      <a href="../index.html#course-map" class="nav-link">課程地圖</a>
+      <a href="./troubleshooting.html" class="nav-link">排錯指引</a>
+      <a href="./prompts.html" class="nav-link">Prompt 範本庫</a>
+    </nav>
   </header>
-  <main class="container" style="padding:64px 20px 112px;">
-    <div class="soon-card">
-      <span class="soon-badge">附錄骨架 · 第二階段擴充</span>
-      <h1 class="soon-title">附錄 C：Blender 常用快捷鍵表（macOS / Windows）</h1>
-      <p class="soon-desc">目前第 2 章已收錄核心視角快捷鍵；完整版將補齊 G/R/S 軸向鎖定、對齊與渲染常用按鍵對照。</p>
-      <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
-        <a href="../lessons/02-basics.html#shortcuts" class="btn-secondary">先看第 2 章視角快捷鍵</a>
-        <a href="../index.html#course-map" class="btn-primary">返回課程地圖</a>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container">
+        <nav class="lesson-breadcrumb" aria-label="麵包屑導覽">
+          <a href="../index.html">首頁</a><span>/</span><span>附錄 C：快捷鍵表</span>
+        </nav>
+        <div class="lesson-head-row">
+          <div>
+            <div class="lesson-kicker"><span>APPENDIX C · macOS / Windows 即時切換</span></div>
+            <h1 class="lesson-title">Blender 常用快捷鍵表</h1>
+            <p class="lesson-lead">點擊頂部的 <strong>macOS / Windows</strong> 切換按鈕，下方所有按鍵都會同步切換成你電腦的鍵位。</p>
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <section class="lesson-body container">
+      <div class="chapter-layout">
+        <aside class="chapter-toc lesson-toc-sticky" aria-label="附錄目錄">
+          <div class="chapter-toc-title">附錄 C 目錄</div>
+          <ul class="chapter-toc-list">
+            <li><a href="#nav" class="chapter-toc-item is-active"><span class="toc-dot"></span>3D 視角操作</a></li>
+            <li><a href="#transform" class="chapter-toc-item"><span class="toc-dot"></span>選取與變換（G/R/S）</a></li>
+            <li><a href="#ui" class="chapter-toc-item"><span class="toc-dot"></span>介面與檔案操作</a></li>
+            <li><a href="#render" class="chapter-toc-item"><span class="toc-dot"></span>渲染與復原</a></li>
+          </ul>
+          <hr class="lesson-toc-divider" />
+          <a href="./prompts.html" class="lesson-toc-nav-link"><span>← 附錄 B：Prompt 範本庫</span></a>
+          <a href="../index.html#course-map" class="lesson-toc-nav-link"><span>回到課程地圖</span><span>→</span></a>
+        </aside>
+
+        <div class="chapter-main">
+          <section class="lesson-section" id="nav">
+            <h2 class="lesson-section-title">3D 視角操作</h2>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead><tr><th>操作目的</th><th>滑鼠 / 鍵盤</th><th>筆電觸控板替代</th></tr></thead>
+                <tbody>
+                  <tr><td>旋轉視角（Orbit）</td><td>按住 <span class="kbd">滑鼠中鍵</span> 拖曳</td><td><span class="kbd" data-os-shortcut data-mac="Option + 左鍵拖曳" data-win="Alt + 左鍵拖曳">Option + 左鍵拖曳</span></td></tr>
+                  <tr><td>平移視角（Pan）</td><td><span class="kbd">Shift + 中鍵</span> 拖曳</td><td><span class="kbd" data-os-shortcut data-mac="Shift + Option + 左鍵" data-win="Shift + Alt + 左鍵">Shift + Option + 左鍵</span></td></tr>
+                  <tr><td>縮放視角（Zoom）</td><td>滾動 <span class="kbd">滑鼠滾輪</span></td><td>雙指開合縮放</td></tr>
+                  <tr><td>前 / 右 / 頂視圖</td><td>數字鍵 <span class="kbd">1</span> / <span class="kbd">3</span> / <span class="kbd">7</span></td><td>開啟 Emulate Numpad</td></tr>
+                  <tr><td>透視 / 正交切換</td><td>數字鍵 <span class="kbd">5</span></td><td>點擊視窗右側正交圖示</td></tr>
+                  <tr><td>切換相機視角</td><td>數字鍵 <span class="kbd">0</span></td><td>點擊視窗右側相機圖示</td></tr>
+                  <tr><td>視角迷路拉回中心</td><td><span class="kbd">Home</span>（全部）/ <span class="kbd">.</span>（選取物）</td><td><span class="kbd" data-os-shortcut data-mac="Fn + 左方向鍵" data-win="Home">Fn + 左方向鍵</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="transform">
+            <h2 class="lesson-section-title">選取與變換（G / R / S）</h2>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead><tr><th>操作目的</th><th>快捷鍵</th><th>新手提示</th></tr></thead>
+                <tbody>
+                  <tr><td>選取單一物件 / 全選</td><td>左鍵 / <span class="kbd">A</span></td><td>取消全選連按兩下 <span class="kbd">A</span> 或按 <span class="kbd" data-os-shortcut data-mac="Option + A" data-win="Alt + A">Option + A</span></td></tr>
+                  <tr><td>移動物件（Grab）</td><td><span class="kbd">G</span></td><td>再按 <span class="kbd">X</span> / <span class="kbd">Y</span> / <span class="kbd">Z</span> 可鎖定單軸移動</td></tr>
+                  <tr><td>水平貼地移動</td><td><span class="kbd">G</span> → <span class="kbd">Shift + Z</span></td><td>只在地板水平滑動，不會上下飄起來</td></tr>
+                  <tr><td>旋轉物件（Rotate）</td><td><span class="kbd">R</span></td><td><span class="kbd">R</span> → <span class="kbd">Z</span> → <span class="kbd">15</span> → Enter 可精準轉 15°</td></tr>
+                  <tr><td>縮放物件（Scale）</td><td><span class="kbd">S</span></td><td>輸入數字如 <code>0.8</code> 可精準縮放 80%</td></tr>
+                  <tr><td>取消目前變換</td><td><span class="kbd">右鍵 / Esc</span></td><td>尚未左鍵確認前隨時取消回原位</td></tr>
+                  <tr><td>刪除選取物件</td><td><span class="kbd">X</span> 或 <span class="kbd">Delete</span></td><td>誤刪立刻按復原鍵救回</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="ui">
+            <h2 class="lesson-section-title">介面與檔案操作</h2>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead><tr><th>操作目的</th><th>快捷鍵</th><th>說明</th></tr></thead>
+                <tbody>
+                  <tr><td>開關右側 Sidebar（MCP 面板）</td><td><span class="kbd">N</span></td><td>MCP for Blender 分頁與 Poly Haven 開關都在這裡</td></tr>
+                  <tr><td>開關左側工具列</td><td><span class="kbd">T</span></td><td>選擇移動、旋轉、縮放滑鼠圖示</td></tr>
+                  <tr><td>切換顯示模式（Solid / Rendered）</td><td><span class="kbd">Z</span></td><td>開啟圓盤選單快速切換預覽方式</td></tr>
+                  <tr><td>儲存專案檔（.blend）</td><td><span class="kbd" data-os-shortcut data-mac="⌘ + S" data-win="Ctrl + S">⌘ + S</span></td><td>每完成一小步就養成存檔習慣</td></tr>
+                  <tr><td>另存新檔</td><td><span class="kbd" data-os-shortcut data-mac="⌘ + Shift + S" data-win="Ctrl + Shift + S">⌘ + Shift + S</span></td><td>大改版前留一份備份最安心</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="render">
+            <h2 class="lesson-section-title">渲染與復原</h2>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead><tr><th>操作目的</th><th>快捷鍵</th><th>說明</th></tr></thead>
+                <tbody>
+                  <tr><td>復原上一步（Undo）</td><td><span class="kbd" data-os-shortcut data-mac="⌘ + Z" data-win="Ctrl + Z">⌘ + Z</span></td><td>手動微調放歪時救命神鍵</td></tr>
+                  <tr><td>重做（Redo）</td><td><span class="kbd" data-os-shortcut data-mac="⌘ + Shift + Z" data-win="Ctrl + Shift + Z">⌘ + Shift + Z</span></td><td>復原太多步時回復回來</td></tr>
+                  <tr><td>本機渲染單張成品圖</td><td><span class="kbd" data-os-shortcut data-mac="Fn + F12 / F12" data-win="F12">Fn + F12 / F12</span></td><td>使用目前引擎（主線為免費 Eevee）出圖</td></tr>
+                  <tr><td>開啟上一次渲染視窗</td><td><span class="kbd" data-os-shortcut data-mac="Fn + F11 / F11" data-win="F11">Fn + F11 / F11</span></td><td>不用重算即可重新檢視剛算好的成品</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <div class="lesson-pager">
+            <a href="./prompts.html" class="btn-secondary">← 附錄 B：Prompt 範本庫</a>
+            <a href="../index.html#course-map" class="btn-primary">回到課程地圖 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
 </body>
 </html>
