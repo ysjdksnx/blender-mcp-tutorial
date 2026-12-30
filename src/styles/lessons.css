@@ -358,6 +358,43 @@
   word-break: break-word;
 }
 
+/* Video Player Card (Embedded MP4) */
+.video-player-card {
+  background: var(--bg-card-dark);
+  border: 1px solid var(--line-card-dark);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.lesson-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-band);
+}
+
+.video-player-bar {
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line-card-dark);
+}
+
+.video-player-meta {
+  font-size: 12.5px;
+  line-height: 19px;
+  color: var(--ink-secondary);
+}
+
+.video-script-btn {
+  padding: 6px 12px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
 /* Video placeholder drawer */
 .video-meta-row {
   display: flex;

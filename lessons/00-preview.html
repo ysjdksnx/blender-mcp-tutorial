@@ -156,15 +156,14 @@
 
           <section class="lesson-section" id="video" data-video-placeholder>
             <h2 class="lesson-section-title">0.3 教學影片導覽</h2>
-            <div class="video-placeholder" role="region" aria-label="第 0 章影片佔位框">
-              <button type="button" class="video-play-btn" data-video-script-toggle aria-expanded="false" aria-label="檢視第 0 章錄製腳本摘要">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <polygon points="7 4 20 12 7 20 7 4"></polygon>
-                </svg>
-              </button>
-              <div class="video-caption">影片錄製中 · V0 成果預覽（約 02:00）</div>
-              <div class="video-meta-row">
-                <button type="button" class="btn-secondary" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
+            <div class="video-player-card">
+              <video class="lesson-video" controls playsinline preload="metadata" poster="../img/final-render.png">
+                <source src="../video/ch00-preview.mp4" type="video/mp4" />
+                你的瀏覽器不支援 HTML5 影片播放，請改用現代瀏覽器開啟。
+              </video>
+              <div class="video-player-bar">
+                <span class="video-player-meta">第 0 章示範影片 · 0:32 · 無聲繁中字幕版（Blender 5.2.1 實機渲染）</span>
+                <button type="button" class="btn-secondary video-script-btn" data-video-script-toggle aria-expanded="false">檢視錄製腳本摘要</button>
               </div>
             </div>
             <div class="video-script-drawer" data-video-script-drawer hidden>
