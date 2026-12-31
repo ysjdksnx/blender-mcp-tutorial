@@ -64,11 +64,10 @@
         <aside class="chapter-toc lesson-toc-sticky" aria-label="本章目錄">
           <div class="chapter-toc-title">本章目錄</div>
           <ul class="chapter-toc-list">
-            <li><a href="#video" class="chapter-toc-item is-active"><span class="toc-dot"></span>3.1 連線操作影片</a></li>
-            <li><a href="#connect" class="chapter-toc-item"><span class="toc-dot"></span>3.2 啟動 Blender 端 Server</a></li>
-            <li><a href="#verify" class="chapter-toc-item"><span class="toc-dot"></span>3.3 請 AI 驗證連線</a></li>
-            <li><a href="#trouble" class="chapter-toc-item"><span class="toc-dot"></span>3.4 常見排錯清單</a></li>
-            <li><a href="#quiz" class="chapter-toc-item"><span class="toc-dot"></span>3.5 章節小測驗</a></li>
+            <li><a href="#connect" class="chapter-toc-item is-active"><span class="toc-dot"></span>3.1 啟動 Blender 端 Server</a></li>
+            <li><a href="#verify" class="chapter-toc-item"><span class="toc-dot"></span>3.2 請 AI 驗證連線</a></li>
+            <li><a href="#trouble" class="chapter-toc-item"><span class="toc-dot"></span>3.3 常見排錯清單</a></li>
+            <li><a href="#quiz" class="chapter-toc-item"><span class="toc-dot"></span>3.4 章節小測驗</a></li>
           </ul>
           <hr class="lesson-toc-divider" />
           <a href="./02-basics.html" class="lesson-toc-nav-link"><span>← 上一章：生存指南</span></a>
@@ -76,34 +75,8 @@
         </aside>
 
         <div class="chapter-main">
-          <section class="lesson-section" id="video" data-video-placeholder>
-            <h2 class="lesson-section-title">3.1 連線教學影片</h2>
-            <div class="video-player-card">
-              <video class="lesson-video" controls playsinline preload="metadata" poster="../img/lessons/02-solid-viewport.png">
-                <source src="../video/ch03-connect-mcp.mp4" type="video/mp4" />
-                你的瀏覽器不支援 HTML5 影片播放，請改用現代瀏覽器開啟。
-              </video>
-              <div class="video-player-bar">
-                <span class="video-player-meta">第 3 章教學影片 · 0:46</span>
-                <button type="button" class="btn-secondary video-script-btn" data-video-script-toggle aria-expanded="false">影片重點摘要</button>
-              </div>
-            </div>
-            <div class="video-script-drawer" data-video-script-drawer hidden>
-              <strong>影片重點與時間軸：</strong>
-              <ul class="lesson-list" style="margin-top:8px;">
-                <li>0:00 第三章：連接 Blender 與 Antigravity</li>
-                <li>0:06 按 N 鍵打開 MCP for Blender 分頁</li>
-                <li>0:12 勾選 Use Poly Haven 啟用免費素材庫</li>
-                <li>0:18 點擊 Connect，確認 localhost:9876 已連線</li>
-                <li>0:26 貼上驗證指令，能讀出版本與物件即成功</li>
-                <li>0:34 連不上時檢查視窗開啟、勾選與 9876 埠</li>
-                <li>0:41 前往第 4 章：第一個 Prompt</li>
-              </ul>
-            </div>
-          </section>
-
           <section class="lesson-section" id="connect">
-            <h2 class="lesson-section-title">3.2 四步驟啟動 Blender MCP 與免費素材庫</h2>
+            <h2 class="lesson-section-title">3.1 四步驟啟動 Blender MCP 與免費素材庫</h2>
             <div class="steps-grid">
               <div class="step-card">
                 <span class="step-num">1</span>
@@ -140,10 +113,14 @@
                 <p>預設所有素材庫都是關閉（<code>off</code>）的。如果沒勾選就請 AI 找家具，AI 會收到提示：<code>Poly Haven is switched off. Ask the user to tick it in the MCP for Blender sidebar.</code> 只要回側邊欄打勾即可立即生效！</p>
               </div>
             </div>
+            <div class="lesson-media-frame">
+              <img src="../img/lessons/03-mcp-npanel.png" alt="Blender 右側 N 面板連線示意：勾選 Use Poly Haven 並點擊 Connect to MCP server" />
+              <span class="concept-badge">右側 N 面板設定示意</span>
+            </div>
           </section>
 
           <section class="lesson-section" id="verify">
-            <h2 class="lesson-section-title">3.3 在 Antigravity 用一句話驗證連線</h2>
+            <h2 class="lesson-section-title">3.2 在 Antigravity 用一句話驗證連線</h2>
             <p class="lesson-prose">按下下方複製按鈕，把這句指令貼到 Antigravity 對話框裡送出。AI 會自動呼叫 <code>get_addon_status</code> 與 <code>get_scene_info</code>：</p>
             <div class="prompt-box">
               <div class="prompt-box-head">
@@ -156,7 +133,7 @@
           </section>
 
           <section class="lesson-section" id="trouble">
-            <h2 class="lesson-section-title">3.4 連不上怎麼辦？快速排錯清單</h2>
+            <h2 class="lesson-section-title">3.3 連不上怎麼辦？快速排錯清單</h2>
             <div class="callout callout-warn">
               <div>
                 <div class="callout-title">最常見錯誤訊息</div>
@@ -204,7 +181,7 @@
           </section>
 
           <section class="lesson-section" id="quiz">
-            <h2 class="lesson-section-title">3.5 章節小測驗</h2>
+            <h2 class="lesson-section-title">3.4 章節小測驗</h2>
             <div data-quiz>
               <script type="application/json">
                 {
